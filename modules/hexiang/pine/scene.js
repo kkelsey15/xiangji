@@ -23,7 +23,7 @@ void main(){vec2 p=vec2(uv.x*1671.,(1.-uv.y)*941.);float x=p.x;
  float tone=fbm(vec2(p.x/240.-t*.035,p.y/65.+t*.012));vec3 ink=mix(vec3(.77,.845,.84),vec3(.945,.965,.947),smoothstep(.25,.76,tone));gl_FragColor=vec4(ink,a*breathe);}`;
 class PineScene{
  constructor(c=canvas()){this.canvas=c;this.g=c.getContext('2d',{alpha:false});this.images={};this.time=0;this.frames=0;this.view='live';this.paused=false;this.ready=false;this.enabled={branches:true,clouds:true,shadows:true};this.parameters=C.parameters;this.metrics={renderer:null,errors:[],maxNeedleAngle:0};this.desk=path(C.desk);}
- async load(){await Promise.all(Object.entries(PineAssets).map(async([key,src])=>{const im=new Image();im.src=src;await im.decode();this.images[key]=im}));
+ async load(){await Promise.all(Object.entries(PineAssets).map(async([key,src])=>{const im=new Image();im.fetchPriority=window.XJAssetPriority||'auto';im.src=src;await im.decode();this.images[key]=im}));await window.XJWaitActive?.();
  this.cloudMask=canvas();const g=this.cloudMask.getContext('2d');g.fillStyle='white';g.fill(path(C.cloudRegion));
  // Inward-feathered receiving mask. No mist alpha may escape into foreground rocks or desk.
  const inner=canvas(),ig=inner.getContext('2d');ig.filter='blur(12px)';ig.drawImage(this.cloudMask,0,0);ig.filter='none';ig.globalCompositeOperation='destination-in';ig.drawImage(this.cloudMask,0,0);this.cloudMask=inner;

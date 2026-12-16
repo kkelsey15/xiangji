@@ -75,9 +75,11 @@ if (debug) {
   folio.append(guides);
 }
 
-configuration.ingredients.filter(item => item.image).forEach(({ image }) => {
-  const preloaded = new Image(); preloaded.src = image;
-});
+const imageCache=new Map();let turnGeneration=0;
+function ensureImage(url,low=false){if(imageCache.has(url))return imageCache.get(url);const task=new Promise((resolve,reject)=>{const im=new Image;im.fetchPriority=low?'low':'high';im.decoding='async';im.onload=()=>im.decode().then(resolve,reject);im.onerror=reject;im.src=url;});imageCache.set(url,task);task.catch(()=>imageCache.delete(url));return task;}
+function ensurePage(index){return Promise.all((pages[index]?.items||[]).filter(x=>x.image).map(x=>ensureImage(x.image)));}
+function warmAdjacent(){const items=pages[pageIndex+1]?.items||[];let i=0;const nextImage=()=>{if(i>=items.length||document.hidden)return;const item=items[i++];if(item.image)ensureImage(item.image,true).catch(()=>{}).finally(()=>setTimeout(nextImage,180));else nextImage();};(window.requestIdleCallback||setTimeout)(nextImage);}
+
 const chinese = value => value < 11 ? ['零','一','二','三','四','五','六','七','八','九','十'][value] : String(value);
 
 function renderPage() {
@@ -139,7 +141,7 @@ function renderPage() {
 
 function finishTurn(targetIndex) {
   pageIndex = targetIndex;
-  renderPage();
+  renderPage();warmAdjacent();
   requestAnimationFrame(() => {
     folio.classList.remove('is-turning');
     turnTimer = window.setTimeout(() => {
@@ -149,10 +151,10 @@ function finishTurn(targetIndex) {
   });
 }
 
-function turnPage(direction) {
+async function turnPage(direction) {
   const targetIndex = pageIndex + direction;
   if (turning || targetIndex < 0 || targetIndex >= pages.length) return;
-  turning = true;
+  turning = true;const generation=++turnGeneration;try{await ensurePage(targetIndex)}catch{turning=false;return}if(generation!==turnGeneration)return;
   if (reduceMotion.matches) {
     finishTurn(targetIndex);
   } else {
@@ -162,6 +164,7 @@ function turnPage(direction) {
 }
 
 function closeFolio() {
+  turnGeneration++;
   if (turnTimer !== null) window.clearTimeout(turnTimer);
   turning = false;
   folio.classList.remove('is-turning');
@@ -170,7 +173,7 @@ function closeFolio() {
   } else if (window.location.protocol === 'file:') {
     window.location.href = '../../../../index.html#cangxiangge';
   } else {
-    window.location.href = '/';
+    window.location.href = '../../../../index.html#cangxiangge';
   }
 }
 
@@ -184,4 +187,5 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-renderPage();
+const initialDisplay=document.querySelector('.display');initialDisplay.style.visibility='hidden';
+ensurePage(0).then(()=>{renderPage();initialDisplay.style.visibility='';requestAnimationFrame(()=>requestAnimationFrame(()=>parent.postMessage({type:'xiangji:folio-ready'},location.origin)));warmAdjacent();}).catch(()=>{renderPage();initialDisplay.style.visibility='';requestAnimationFrame(()=>requestAnimationFrame(()=>parent.postMessage({type:'xiangji:folio-ready'},location.origin)));});

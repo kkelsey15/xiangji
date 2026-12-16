@@ -1,7 +1,7 @@
 (async()=>{'use strict';while(!window.UIB)await new Promise(r=>setTimeout(r,25));const buttons=[...document.querySelectorAll('[data-scene-direction]')];for(const b of buttons)b.disabled=true;const R=await createRealmScenes(UIB.core);window.HexiangScenes=R.catalog;const originalSession=HexiangSession.snapshot;HexiangSession.snapshot=()=>({...originalSession(),sceneId:R.id,sceneName:R.catalog.find(v=>v.id===R.id).name});
 function caption(){const v=R.catalog.find(v=>v.id===R.id);document.querySelector('#ui-scene-caption h1').textContent=v.name;document.querySelector('#ui-scene-caption p').textContent=v.subtitle;document.title='浮生若草 · '+v.name+' · R3.9A';}
 for(const b of buttons){b.disabled=false;b.setAttribute('aria-label',+b.dataset.sceneDirection<0?'前一香境':'后一香境');b.onclick=()=>{if(R.shift(+b.dataset.sceneDirection))caption()};}const requested=new URLSearchParams(location.search).get('realm');if(requested)R.set(requested);caption();
-window.addEventListener('hexiang:scene-change',caption);
+window.addEventListener('hexiang:scene-change',caption);window.addEventListener('hexiang:scene-loading',e=>{for(const b of buttons)b.disabled=e.detail.loading;document.querySelector('#ui-primary').inert=e.detail.loading;});
 // Preserve the existing shared audio switch contract. There are no licensed scene-specific sources yet.
 window.HexiangEnvironmentAudio={scene:()=>R.id,configure:(id,options)=>{const conf=id==='rain-window'?YTConfig.audio:id==='pine-gathering'?PineConfig.audio:id==='moon-fragrance'?MoonConfig.audio:null;if(conf)Object.assign(conf,options);return conf;}};
 })().catch(e=>console.error('Scene adapter:',e));
