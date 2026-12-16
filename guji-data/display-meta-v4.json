@@ -1,0 +1,1969 @@
+{
+  "GJ_001": {
+    "people": [
+      {
+        "id": "GJREL_0089",
+        "entryId": "GJ_001",
+        "kind": "人物",
+        "targetName": "岑之敬",
+        "sourceIds": [
+          "TXT_381"
+        ],
+        "evidenceIds": [
+          "EV2-016"
+        ],
+        "evidenceQuote": "焚香读孝经\n\n岑之敬字由礼，淳厚有孝行。五岁读孝经，必焚香正坐。\n〔行为上下文另段〕\n焚香读孝经\n\n岑之敬字由礼，淳厚有孝行。五岁读孝经，必焚香正坐。",
+        "relationType": "被传记记述的行为人",
+        "targetEntityIds": [
+          "PER_005"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-089",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "香谱作由礼、必焚；陈书作思礼、每烧；分版本保留，不合成通行本。",
+        "round2Target": "PER_005",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0092",
+        "entryId": "GJ_001",
+        "kind": "人物",
+        "targetName": "岑之敬",
+        "sourceIds": [
+          "TXT_382"
+        ],
+        "evidenceIds": [
+          "EV2-018"
+        ],
+        "evidenceQuote": "之敬年五岁，读孝经，每烧香正坐，亲戚咸加叹异。\n〔行为上下文另段〕\n之敬年五岁，读孝经，每烧香正坐，亲戚咸加叹异。",
+        "relationType": "被传记记述的行为人",
+        "targetEntityIds": [
+          "PER_005"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-092",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "陈书相关段落完整；主体岑之敬，叙者不是岑本人。",
+        "round2Target": "PER_005",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-016",
+        "sid": "TXT_381",
+        "authorAndRole": "陈敬（编纂）",
+        "authorEra": "宋"
+      },
+      {
+        "id": "EV2-017",
+        "sid": "TXT_382",
+        "authorAndRole": "姚思廉（编纂）",
+        "authorEra": "唐"
+      },
+      {
+        "id": "EV2-018",
+        "sid": "TXT_382",
+        "authorAndRole": "姚思廉（编纂）",
+        "authorEra": "唐"
+      },
+      {
+        "id": "EV2-105",
+        "sid": "TXT_382",
+        "authorAndRole": "姚思廉（编纂）",
+        "authorEra": "唐"
+      }
+    ]
+  },
+  "GJ_002": {
+    "people": [
+      {
+        "id": "GJREL_0116",
+        "entryId": "GJ_002",
+        "kind": "人物",
+        "targetName": "曾巩",
+        "sourceIds": [
+          "TXT_388"
+        ],
+        "evidenceIds": [
+          "EV2-029"
+        ],
+        "evidenceQuote": "凝斋香\n\n曾子固\n\n每觉西斋景最幽，不知官是古诸侯。一尊风月身无事，千里耕桑岁共秋。云水醒心鸣好鸟，玉泉清耳漱沉流。香烟细细临黄卷，凝在香烟最上头。\n〔行为上下文另段〕\n凝斋香\n\n曾子固\n\n每觉西斋景最幽，不知官是古诸侯。一尊风月身无事，千里耕桑岁共秋。云水醒心鸣好鸟，玉泉清耳漱沉流。香烟细细临黄卷，凝在香烟最上头。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_008"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-116",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "香谱题凝斋香、岁共秋、玉泉、漱沉流、香烟、凝在香烟。",
+        "round2Target": "PER_008",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0119",
+        "entryId": "GJ_002",
+        "kind": "人物",
+        "targetName": "曾巩",
+        "sourceIds": [
+          "TXT_389"
+        ],
+        "evidenceIds": [
+          "EV2-081",
+          "EV2-030"
+        ],
+        "evidenceQuote": "南丰先生元丰类稿\n\n[北宋] 曾巩 撰 · [明] 曾懋爵 校订\n\nAll Books\n\n南丰先生元丰髅稿卷之七，\n\n南丰后学赵师圣出入阅定。\n\n明从裔懋爵于仁父同男以居较刻\n〔行为上下文另段〕\n凝香斋\n\n每觉西斋景最幽，不知官是古诸侯。一尊风月身无事，千里耕桑岁有秋。云水醒心鸣好鸟，玉沙清耳漱寒流。沉烟细细临黄卷，疑在香炉最上头。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_008"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-119",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "别集题凝香斋、岁有秋、玉沙、漱寒流、沉烟、疑在香炉；不替换388。",
+        "round2Target": "PER_008",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-029",
+        "sid": "TXT_388",
+        "authorAndRole": "曾巩（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      },
+      {
+        "id": "EV2-030",
+        "sid": "TXT_389",
+        "authorAndRole": "曾巩",
+        "authorEra": "宋"
+      },
+      {
+        "id": "EV2-031",
+        "sid": "TXT_389",
+        "authorAndRole": "曾巩",
+        "authorEra": "宋"
+      },
+      {
+        "id": "EV2-081",
+        "sid": "TXT_389",
+        "authorAndRole": "曾巩",
+        "authorEra": "宋"
+      }
+    ]
+  },
+  "GJ_003": {
+    "people": [
+      {
+        "id": "GJREL_0163",
+        "entryId": "GJ_003",
+        "kind": "人物",
+        "targetName": "王禹偁",
+        "sourceIds": [
+          "TXT_403"
+        ],
+        "evidenceIds": [
+          "EV2-089",
+          "EV2-043"
+        ],
+        "evidenceQuote": "焚香读易\n　　公退之暇戴华阳巾披鹤氅衣手执周易一卷焚香黙坐消遣世虑〈王元之竹楼记〉\n〔行为上下文另段〕\n焚香读易\n\n公退之暇，戴华阳巾，披鹤氅衣，手执周易一卷，焚香默坐，消遣世虑。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_020"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-163",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "本轮主证是香谱转引相关段落；竹楼读易明确，抚琴另属宜鼓琴的环境建议，不能拼为同时实际抚琴。",
+        "round2Target": "PER_020",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-043",
+        "sid": "TXT_403",
+        "authorAndRole": "王禹偁",
+        "authorEra": "北宋"
+      },
+      {
+        "id": "EV2-089",
+        "sid": "TXT_403",
+        "authorAndRole": "王禹偁",
+        "authorEra": "北宋"
+      }
+    ]
+  },
+  "GJ_004": {
+    "people": [
+      {
+        "id": "GJREL_0156",
+        "entryId": "GJ_004",
+        "kind": "人物",
+        "targetName": "文徵明",
+        "sourceIds": [
+          "TXT_401"
+        ],
+        "evidenceIds": [
+          "EV2-087",
+          "EV2-040"
+        ],
+        "evidenceQuote": "文物统一编号  | 赠帖000012N000000000\n作品号  | 赠帖00001200001\n品名  | 平远山房法帖（一）　册　明文徵明书诗\nModelbooks of the Level Distance Retreat (Pingyuan Shanfang), (One)： Poems\n分类  | 法帖\n作者  | 文徵明,Wen Zhengming\n书体  | 行书\n数量  | 一幅\n作品语文  | 汉文\n〔行为上下文另段〕\n（第二十三则）焚香。银叶荧荧宿火明。碧烟不动水沈清。纸屏竹榻澄怀地。细雨春寒燕寝情。妙境可参先鼻观。俗缘都尽况心兵。日长自展南华读。转觉逍遥道味生。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_018"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-156",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "原27126法帖册和2528自书卷身份已分开；烟/烟、沈/沉、屏/屛、逍遥/消摇并存。以原馆藏27126为主证。",
+        "round2Target": "PER_018",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-040",
+        "sid": "TXT_401",
+        "authorAndRole": "文徵明",
+        "authorEra": "明"
+      },
+      {
+        "id": "EV2-041",
+        "sid": "TXT_401",
+        "authorAndRole": "文徵明",
+        "authorEra": "明"
+      },
+      {
+        "id": "EV2-087",
+        "sid": "TXT_401",
+        "authorAndRole": "文徵明",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_005": {
+    "people": [
+      {
+        "id": "GJREL_0180",
+        "entryId": "GJ_005",
+        "kind": "人物",
+        "targetName": "陆游",
+        "sourceIds": [
+          "TXT_408"
+        ],
+        "evidenceIds": [
+          "EV2-048"
+        ],
+        "evidenceQuote": "斋中弄笔偶书示子聿\n　　左右琴樽静不哗放翁新作老生涯焚香细读斜川集𠉀火亲烹顾渚茶书为半酣差近古诗虽苦思未名家一窗残日呼愁起袅袅江城咽𦱤笳\n〔行为上下文另段〕\n斋中弄笔偶书示子聿\n　　左右琴樽静不哗放翁新作老生涯焚香细读斜川集𠉀火亲烹顾渚茶书为半酣差近古诗虽苦思未名家一窗残日呼愁起袅袅江城咽𦱤笳",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_001"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-180",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "读斜川集与烹顾渚茶明确；左右琴樽只支持陈设，不证明当时弹琴。",
+        "round2Target": "PER_001",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-048",
+        "sid": "TXT_408",
+        "authorAndRole": "陆游",
+        "authorEra": "南宋"
+      },
+      {
+        "id": "EV2-049",
+        "sid": "TXT_408",
+        "authorAndRole": "陆游",
+        "authorEra": "南宋"
+      }
+    ]
+  },
+  "GJ_006": {
+    "people": [
+      {
+        "id": "GJREL_0145",
+        "entryId": "GJ_006",
+        "kind": "人物",
+        "targetName": "陆游",
+        "sourceIds": [
+          "TXT_398"
+        ],
+        "evidenceIds": [
+          "EV2-104"
+        ],
+        "evidenceQuote": "小隐轻华屋。深山自结茅。乱苔侵石磴。疎竹映花梢。泉濑含清韵。风来慰淡交。闭门烧柏子。好把道书抄。\n〔行为上下文另段〕\n小隐轻华屋。深山自结茅。乱苔侵石磴。疎竹映花梢。泉濑含清韵。风来慰淡交。闭门烧柏子。好把道书抄。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_001"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-145",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "柏子为原文明名、诗人抄道书为诗中叙事；不等于终生嗜好。",
+        "round2Target": "PER_001",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-104",
+        "sid": "TXT_398",
+        "authorAndRole": "陆游",
+        "authorEra": "南宋"
+      }
+    ]
+  },
+  "GJ_007": {
+    "people": [
+      {
+        "id": "GJREL_0065",
+        "entryId": "GJ_007",
+        "kind": "人物",
+        "targetName": "欧阳通",
+        "sourceIds": [
+          "TXT_065"
+        ],
+        "evidenceIds": [
+          "EV2-074"
+        ],
+        "evidenceQuote": "麝香墨\n　　欧阳通每书其墨必古松之烟末以麝香方下笔〈李孝美墨谱〉\n〔行为上下文另段〕\n麝香墨\n　　欧阳通每书其墨必古松之烟末以麝香方下笔〈李孝美墨谱〉",
+        "relationType": "被后世记述的香墨书写者",
+        "targetEntityIds": [],
+        "targetConceptId": "GJTAG_173",
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-065",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "欧阳通=被记述书写者；周嘉胄=编者；麝香入墨，不是烧香。",
+        "round2Target": "未建正式PER_ID",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "称谓保留"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-074",
+        "sid": "TXT_065",
+        "authorAndRole": "周嘉胄（编纂；据原库同书条目，个别原记录未填）",
+        "authorEra": "明（周嘉胄编）；李孝美为引书作者"
+      }
+    ]
+  },
+  "GJ_008": {
+    "people": [
+      {
+        "id": "GJREL_0222",
+        "entryId": "GJ_008",
+        "kind": "人物",
+        "targetName": "袁宗道",
+        "sourceIds": [
+          "TXT_421"
+        ],
+        "evidenceIds": [
+          "EV2-060"
+        ],
+        "evidenceQuote": "伯修酷爱白、苏二公，而嗜长公尤甚。每下直，辄焚香静坐，命小奴伸纸，书二公闲适诗，或小文，或诗余一二幅，倦则手一编而卧，皆山林会心语，近懒近放者也。余每过抱瓮亭，即笑之曰：「兄与长公，真是一种气味。」伯修曰：「何故？」余曰：「长公能言，吾兄能嗜，然长公垂老玉局，吾兄直东华，事业方始，其不能行一也。」伯修大笑，且曰：「吾年止是东坡守高密时，已约寅年入山，彼时才得四十三岁，去坡翁玉局尚二十余年，未可谓不能行也。昔乐天七十致仕，尚自以为达，故其诗云『达哉达哉白乐天』，此犹白头老寡妇，以贞骄人，吾不学也。」因相与大笑。\n〔行为上下文另段〕\n伯修酷爱白、苏二公，而嗜长公尤甚。每下直，辄焚香静坐，命小奴伸纸，书二公闲适诗，或小文，或诗余一二幅，倦则手一编而卧，皆山林会心语，近懒近放者也。余每过抱瓮亭，即笑之曰：「兄与长公，真是一种气味。」伯修曰：「何故？」余曰：「长公能言，吾兄能嗜，然长公垂老玉局，吾兄直东华，事业方始，其不能行一也。」伯修大笑，且曰：「吾年止是东坡守高密时，已约寅年入山，彼时才得四十三岁，去坡翁玉局尚二十余年，未可谓不能行也。昔乐天七十致仕，尚自以为达，故其诗云『达哉达哉白乐天』，此犹白头老寡妇，以贞骄人，吾不学也。」因相与大笑。",
+        "relationType": "被记述书写者",
+        "targetEntityIds": [
+          "PER_032"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-222",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "袁宏道记袁宗道抄白苏诗；书写者不能换成作者；识典同篇有OCR差异，主证仍用原核验本。",
+        "round2Target": "PER_032",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0223",
+        "entryId": "GJ_008",
+        "kind": "人物",
+        "targetName": "袁宏道",
+        "sourceIds": [
+          "TXT_421"
+        ],
+        "evidenceIds": [
+          "EV2-060"
+        ],
+        "evidenceQuote": "伯修酷爱白、苏二公，而嗜长公尤甚。每下直，辄焚香静坐，命小奴伸纸，书二公闲适诗，或小文，或诗余一二幅，倦则手一编而卧，皆山林会心语，近懒近放者也。余每过抱瓮亭，即笑之曰：「兄与长公，真是一种气味。」伯修曰：「何故？」余曰：「长公能言，吾兄能嗜，然长公垂老玉局，吾兄直东华，事业方始，其不能行一也。」伯修大笑，且曰：「吾年止是东坡守高密时，已约寅年入山，彼时才得四十三岁，去坡翁玉局尚二十余年，未可谓不能行也。昔乐天七十致仕，尚自以为达，故其诗云『达哉达哉白乐天』，此犹白头老寡妇，以贞骄人，吾不学也。」因相与大笑。\n〔行为上下文另段〕\n伯修酷爱白、苏二公，而嗜长公尤甚。每下直，辄焚香静坐，命小奴伸纸，书二公闲适诗，或小文，或诗余一二幅，倦则手一编而卧，皆山林会心语，近懒近放者也。余每过抱瓮亭，即笑之曰：「兄与长公，真是一种气味。」伯修曰：「何故？」余曰：「长公能言，吾兄能嗜，然长公垂老玉局，吾兄直东华，事业方始，其不能行一也。」伯修大笑，且曰：「吾年止是东坡守高密时，已约寅年入山，彼时才得四十三岁，去坡翁玉局尚二十余年，未可谓不能行也。昔乐天七十致仕，尚自以为达，故其诗云『达哉达哉白乐天』，此犹白头老寡妇，以贞骄人，吾不学也。」因相与大笑。",
+        "relationType": "兄弟记文作者",
+        "targetEntityIds": [
+          "PER_031"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-223",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "袁宏道记袁宗道抄白苏诗；书写者不能换成作者；识典同篇有OCR差异，主证仍用原核验本。",
+        "round2Target": "PER_031",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-060",
+        "sid": "TXT_421",
+        "authorAndRole": "袁宏道",
+        "authorEra": "明"
+      },
+      {
+        "id": "EV2-061",
+        "sid": "TXT_421",
+        "authorAndRole": "袁宏道",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_009": {
+    "people": [],
+    "credits": [
+      {
+        "id": "EV2-075",
+        "sid": "TXT_128",
+        "authorAndRole": "陈敬（编纂；据卷四题署，仅补书目层）",
+        "authorEra": "宋"
+      },
+      {
+        "id": "EV2-076",
+        "sid": "TXT_129",
+        "authorAndRole": "周嘉胄（编纂；据原库同书条目，个别原记录未填）",
+        "authorEra": "明"
+      },
+      {
+        "id": "EV2-077",
+        "sid": "TXT_158",
+        "authorAndRole": "李时珍（编纂）",
+        "authorEra": "明"
+      },
+      {
+        "id": "EV2-078",
+        "sid": "TXT_159",
+        "authorAndRole": "周嘉胄（编纂；据原库同书条目，个别原记录未填）",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_010": {
+    "people": [
+      {
+        "id": "GJREL_0254",
+        "entryId": "GJ_010",
+        "kind": "人物",
+        "targetName": "陈继儒",
+        "sourceIds": [
+          "TXT_432"
+        ],
+        "evidenceIds": [
+          "EV2-103",
+          "EV2-072"
+        ],
+        "evidenceQuote": "|  | 岩栖幽事\n作者：陈继儒　明  |\n〔行为上下文另段〕\n* 余每欲藏万卷异书，袭以异锦，熏以异香，茅屋芦帘，纸窗土壁，而终身布衣，啸咏其中。客笑曰：此亦天埌一异人。",
+        "relationType": "愿景叙述者，非已实行事实",
+        "targetEntityIds": [
+          "PER_028"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-254",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "每欲是愿景；不作已经藏万卷、熏万卷的生活事实。",
+        "round2Target": "PER_028",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-072",
+        "sid": "TXT_432",
+        "authorAndRole": "陈继儒",
+        "authorEra": "明"
+      },
+      {
+        "id": "EV2-103",
+        "sid": "TXT_432",
+        "authorAndRole": "陈继儒",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_011": {
+    "people": [
+      {
+        "id": "GJREL_0169",
+        "entryId": "GJ_011",
+        "kind": "人物",
+        "targetName": "陈与义",
+        "sourceIds": [
+          "TXT_405"
+        ],
+        "evidenceIds": [
+          "EV2-091",
+          "EV2-045"
+        ],
+        "evidenceQuote": "简斋诗集卷第十二\n〔行为上下文另段〕\n与伯顺饭于文纬大光出宋汉杰画秋山\n\n[编辑]\n\n焚香消午睡，开画逢秋山。皇都马声中，有此四士闲。离离南国树，闪闪湘水湾。悠悠孤鸟去，澹澹晨辉还。屐上十年蜡，未散腰脚顽。不如一诣君，坐此岩石间。远峰如修眉，近峰如堕鬟。书生饱作祟，眼乱纷斓斑。一笑遗世人，聊破千载颜。诗成即画记，可益不可删。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_022"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-169",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "与伯顺、文纬、大光等共赏宋汉杰画；开画为赏画，不是绘画创作。",
+        "round2Target": "PER_022",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-045",
+        "sid": "TXT_405",
+        "authorAndRole": "陈与义",
+        "authorEra": "宋"
+      },
+      {
+        "id": "EV2-091",
+        "sid": "TXT_405",
+        "authorAndRole": "陈与义",
+        "authorEra": "宋"
+      }
+    ]
+  },
+  "GJ_012": {
+    "people": [
+      {
+        "id": "GJREL_0173",
+        "entryId": "GJ_012",
+        "kind": "人物",
+        "targetName": "俞弁",
+        "sourceIds": [
+          "TXT_406"
+        ],
+        "evidenceIds": [
+          "EV2-092",
+          "EV2-046"
+        ],
+        "evidenceQuote": "作者：俞弁　明  |\n〔行为上下文另段〕\n余性疏懒，平居自粝食粗衣外，无他嗜好，寓情图史，翻阅披校，竟日忘倦。古人 有云：〔缓步当车，晚食当肉。〕此林下人一种真乐。余亦自谓有真乐三，而此不 与焉。读经史百家，忽然有悟，朗诵一过，如对宾客谈论，而无迎送之劳，一乐也 。展玩法书名帖，追想古人笔法，如与客弈棋临局，而无机心之劳，二乐也。焚香 看画，一目千里，云树蔼然，卧游山水，而无跋涉双足之劳，三乐也。以此三乐， 日复一日，盖不知老之将至，何必饫膏粱，乘轻肥，华居鼎食，然后为快哉？遂扁 一室曰〔逸老堂〕。日居其中，铅椠编帙，未尝去手，意有所会，欣然笔之。久而 成帙，勒为二卷，藏诸箧笥，因名曰《逸老堂诗话》。联以志吾之乐，且求愈于饱 食无所用心者云尔。嘉靖丁未，五月望日戊申老人自叙。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_023"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-173",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "俞弁自叙三乐，焚香看画；可作自述而不推配方。",
+        "round2Target": "PER_023",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-046",
+        "sid": "TXT_406",
+        "authorAndRole": "俞弁",
+        "authorEra": "明"
+      },
+      {
+        "id": "EV2-092",
+        "sid": "TXT_406",
+        "authorAndRole": "俞弁",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_013": {
+    "people": [
+      {
+        "id": "GJREL_0095",
+        "entryId": "GJ_013",
+        "kind": "人物",
+        "targetName": "苏轼",
+        "sourceIds": [
+          "TXT_383"
+        ],
+        "evidenceIds": [
+          "EV2-019"
+        ],
+        "evidenceQuote": "沉香山子赋　　　　　　　　苏子瞻\n　　古者以芸为香以兰为芬以郁鬯为祼以脂萧为焚以椒为坚以蕙为薰杜蘅带屈菖蒲荐文麝多忌而本膻苏合若香而实荤嗟吾知之㡬何为六入之所分方根尘之起灭常颠倒其天君每求似于髣髴或鼻劳而妄闻独沉水为近正可以配薝卜而并云矧儋崖之异产实超然而不群既金坚而玉润亦鹤骨而龙筋惟膏液之内足故把握而兼斤顾占城之枯朽宜爨釜而燎蚊宛彼小山巉然可欣如太华之倚天象小孤之插云往夀子之生朝以写我之老勤子方面壁以终日岂亦终归田而自耘幸置此于几席养幽芳于帨帉无一徃之发烈有无穷之氤氲岂非独以饮东坡之夀亦所以食𥠖人之芹也\n〔行为上下文另段〕\n沉香山子赋　　　　　　　　苏子瞻\n　　古者以芸为香以兰为芬以郁鬯为祼以脂萧为焚以椒为坚以蕙为薰杜蘅带屈菖蒲荐文麝多忌而本膻苏合若香而实荤嗟吾知之㡬何为六入之所分方根尘之起灭常颠倒其天君每求似于髣髴或鼻劳而妄闻独沉水为近正可以配薝卜而并云矧儋崖之异产实超然而不群既金坚而玉润亦鹤骨而龙筋惟膏液之内足故把握而兼斤顾占城之枯朽宜爨釜而燎蚊宛彼小山巉然可欣如太华之倚天象小孤之插云往夀子之生朝以写我之老勤子方面壁以终日岂亦终归田而自耘幸置此于几席养幽芳于帨帉无一徃之发烈有无穷之氤氲岂非独以饮东坡之夀亦所以食𥠖人之芹也",
+        "relationType": "赋作者／赠礼者（依和赋题序）",
+        "targetEntityIds": [
+          "PER_002"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-095",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "赋全文与苏辙和赋题序分证保存，后者支持受赠人子由；赠物清供不等于实际焚烧。",
+        "round2Target": "PER_002",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0096",
+        "entryId": "GJ_013",
+        "kind": "人物",
+        "targetName": "苏辙",
+        "sourceIds": [
+          "TXT_383"
+        ],
+        "evidenceIds": [
+          "EV2-021",
+          "EV2-019"
+        ],
+        "evidenceQuote": "和子瞻沉香山子赋一首\n\n仲春中休，子由于是始生。东坡老人居于海南，以沉水、香山遗之，示之以赋，曰：“以为子寿。”乃和而复之。其词曰：\n〔行为上下文另段〕\n沉香山子赋　　　　　　　　苏子瞻\n　　古者以芸为香以兰为芬以郁鬯为祼以脂萧为焚以椒为坚以蕙为薰杜蘅带屈菖蒲荐文麝多忌而本膻苏合若香而实荤嗟吾知之㡬何为六入之所分方根尘之起灭常颠倒其天君每求似于髣髴或鼻劳而妄闻独沉水为近正可以配薝卜而并云矧儋崖之异产实超然而不群既金坚而玉润亦鹤骨而龙筋惟膏液之内足故把握而兼斤顾占城之枯朽宜爨釜而燎蚊宛彼小山巉然可欣如太华之倚天象小孤之插云往夀子之生朝以写我之老勤子方面壁以终日岂亦终归田而自耘幸置此于几席养幽芳于帨帉无一徃之发烈有无穷之氤氲岂非独以饮东坡之夀亦所以食𥠖人之芹也",
+        "relationType": "受赠人子由；独立和赋题序证据",
+        "targetEntityIds": [
+          "PER_006"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-096",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "赋全文与苏辙和赋题序分证保存，后者支持受赠人子由；赠物清供不等于实际焚烧。",
+        "round2Target": "PER_006",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-019",
+        "sid": "TXT_383",
+        "authorAndRole": "苏轼（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      },
+      {
+        "id": "EV2-020",
+        "sid": "TXT_383",
+        "authorAndRole": "苏轼（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      },
+      {
+        "id": "EV2-021",
+        "sid": "TXT_383",
+        "authorAndRole": "苏轼（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      }
+    ]
+  },
+  "GJ_014": {
+    "people": [
+      {
+        "id": "GJREL_0100",
+        "entryId": "GJ_014",
+        "kind": "人物",
+        "targetName": "黄庭坚",
+        "sourceIds": [
+          "TXT_384"
+        ],
+        "evidenceIds": [
+          "EV2-022"
+        ],
+        "evidenceQuote": "宝熏\n\n黄鲁直\n\n贾天锡惠宝熏以兵卫森画戟，燕寝凝清香。\n\n十诗报之\n\n险心游万仞，躁欲生五兵。隐几香一炷，灵台湛空明。昼食鸟窥台，宴坐日过砌。俗氛无因来，烟霏作舆卫。\n\n石蜜化螺甲，榠樝煮水沉。博山孤烟起，对此作森森。\n\n轮囷香事已，郁郁著书画。谁能入吾室，脱汝世俗械。\n\n贾侯怀六韬，家有十二戟。天资喜文事，如我有香癖。\n\n林花飞片片，香归衔泥燕。开阁和春风，还寻蔚宗传。\n\n公虚采芹宫，行乐在小寝。香光当发闻，色败不可稔。\n\n床帷夜气馥，衣桁晓烟凝。风沟鸣急雪，睡鸭照华灯。\n\n雉尾映鞭声，金炉拂太清。班近闻香早，归来学得成。\n\n衣篝丽纨绮，有待乃芬芳。当念真富贵，自熏知见香。\n〔行为上下文另段〕\n宝熏\n\n黄鲁直\n\n贾天锡惠宝熏以兵卫森画戟，燕寝凝清香。\n\n十诗报之\n\n险心游万仞，躁欲生五兵。隐几香一炷，灵台湛空明。昼食鸟窥台，宴坐日过砌。俗氛无因来，烟霏作舆卫。\n\n石蜜化螺甲，榠樝煮水沉。博山孤烟起，对此作森森。\n\n轮囷香事已，郁郁著书画。谁能入吾室，脱汝世俗械。\n\n贾侯怀六韬，家有十二戟。天资喜文事，如我有香癖。\n\n林花飞片片，香归衔泥燕。开阁和春风，还寻蔚宗传。\n\n公虚采芹宫，行乐在小寝。香光当发闻，色败不可稔。\n\n床帷夜气馥，衣桁晓烟凝。风沟鸣急雪，睡鸭照华灯。\n\n雉尾映鞭声，金炉拂太清。班近闻香早，归来学得成。\n\n衣篝丽纨绮，有待乃芬芳。当念真富贵，自熏知见香。",
+        "relationType": "十诗作者及受赠者",
+        "targetEntityIds": [
+          "PER_003"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-100",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "题序支持贾赠黄答；第一首支持隐几观香；第三首材名另有证据；不能把赠者、诗人和配香者混同。",
+        "round2Target": "PER_003",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0101",
+        "entryId": "GJ_014",
+        "kind": "人物",
+        "targetName": "贾天锡",
+        "sourceIds": [
+          "TXT_384"
+        ],
+        "evidenceIds": [
+          "EV2-022"
+        ],
+        "evidenceQuote": "宝熏\n\n黄鲁直\n\n贾天锡惠宝熏以兵卫森画戟，燕寝凝清香。\n\n十诗报之\n\n险心游万仞，躁欲生五兵。隐几香一炷，灵台湛空明。昼食鸟窥台，宴坐日过砌。俗氛无因来，烟霏作舆卫。\n\n石蜜化螺甲，榠樝煮水沉。博山孤烟起，对此作森森。\n\n轮囷香事已，郁郁著书画。谁能入吾室，脱汝世俗械。\n\n贾侯怀六韬，家有十二戟。天资喜文事，如我有香癖。\n\n林花飞片片，香归衔泥燕。开阁和春风，还寻蔚宗传。\n\n公虚采芹宫，行乐在小寝。香光当发闻，色败不可稔。\n\n床帷夜气馥，衣桁晓烟凝。风沟鸣急雪，睡鸭照华灯。\n\n雉尾映鞭声，金炉拂太清。班近闻香早，归来学得成。\n\n衣篝丽纨绮，有待乃芬芳。当念真富贵，自熏知见香。\n〔行为上下文另段〕\n宝熏\n\n黄鲁直\n\n贾天锡惠宝熏以兵卫森画戟，燕寝凝清香。\n\n十诗报之\n\n险心游万仞，躁欲生五兵。隐几香一炷，灵台湛空明。昼食鸟窥台，宴坐日过砌。俗氛无因来，烟霏作舆卫。\n\n石蜜化螺甲，榠樝煮水沉。博山孤烟起，对此作森森。\n\n轮囷香事已，郁郁著书画。谁能入吾室，脱汝世俗械。\n\n贾侯怀六韬，家有十二戟。天资喜文事，如我有香癖。\n\n林花飞片片，香归衔泥燕。开阁和春风，还寻蔚宗传。\n\n公虚采芹宫，行乐在小寝。香光当发闻，色败不可稔。\n\n床帷夜气馥，衣桁晓烟凝。风沟鸣急雪，睡鸭照华灯。\n\n雉尾映鞭声，金炉拂太清。班近闻香早，归来学得成。\n\n衣篝丽纨绮，有待乃芬芳。当念真富贵，自熏知见香。",
+        "relationType": "赠香者",
+        "targetEntityIds": [
+          "PER_007"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-101",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "题序支持贾赠黄答；第一首支持隐几观香；第三首材名另有证据；不能把赠者、诗人和配香者混同。",
+        "round2Target": "PER_007",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-022",
+        "sid": "TXT_384",
+        "authorAndRole": "黄庭坚（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      },
+      {
+        "id": "EV2-023",
+        "sid": "TXT_384",
+        "authorAndRole": "黄庭坚（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      }
+    ]
+  },
+  "GJ_015": {
+    "people": [
+      {
+        "id": "GJREL_0110",
+        "entryId": "GJ_015",
+        "kind": "人物",
+        "targetName": "黄庭坚",
+        "sourceIds": [
+          "TXT_386"
+        ],
+        "evidenceIds": [
+          "EV2-026"
+        ],
+        "evidenceQuote": "次韵答子瞻\n\n山谷\n\n置酒未容虚左，论诗时要指南。迎笑天香满袖，喜君先赴朝参\n\n迎燕温风旋旋，润花小雨斑斑。一炷香中得意，九衢尘里偷闲。\n〔行为上下文另段〕\n次韵答子瞻\n\n山谷\n\n置酒未容虚左，论诗时要指南。迎笑天香满袖，喜君先赴朝参\n\n迎燕温风旋旋，润花小雨斑斑。一炷香中得意，九衢尘里偷闲。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_003"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-110",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "两首各四句；原库串成一首须分首显示。第二首与387相同作品异文。",
+        "round2Target": "PER_003",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0113",
+        "entryId": "GJ_015",
+        "kind": "人物",
+        "targetName": "黄庭坚",
+        "sourceIds": [
+          "TXT_387"
+        ],
+        "evidenceIds": [
+          "EV2-080",
+          "EV2-027"
+        ],
+        "evidenceQuote": "山谷内集诗注巻三　　　宋　黄庭坚　撰\n　　任　渊　注\n〔行为上下文另段〕\n子瞻继和复答二首\n　　置酒未容虚左论诗时要指南迎笑天香满袖喜公新赴朝参〈史记滑嵇传曰齐威王置酒后宫史记魏公子无忌传曰无忌从车骑虚左自迎侯生东京赋曰幸见指南于吾子李善注引桓谭上便宜曰管仲桓公之指南老杜诗颇怪朝参懒乐天诗时暑放朝参〉\n　　迎燕温风旎旎润花小雨斑斑一炷烟中得意九衢尘里偷闲〈礼记月令季夏之月温风始至此借用韵书曰旎旎旌旗从风貌亦借用欧阳公诗轻寒漠漠侵驼褐小雨斑斑作燕泥乐天诗马入九衢尘又诗□健偷闻且勤饮〉",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_003"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-113",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "题作子瞻继和复答二首，旎旎与烟中分别保存；皇朝文鉴是另一选本，不充当同一底本。",
+        "round2Target": "PER_003",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-026",
+        "sid": "TXT_386",
+        "authorAndRole": "黄庭坚（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      },
+      {
+        "id": "EV2-027",
+        "sid": "TXT_387",
+        "authorAndRole": "黄庭坚",
+        "authorEra": "宋"
+      },
+      {
+        "id": "EV2-028",
+        "sid": "TXT_387",
+        "authorAndRole": "黄庭坚",
+        "authorEra": "宋"
+      },
+      {
+        "id": "EV2-080",
+        "sid": "TXT_387",
+        "authorAndRole": "黄庭坚",
+        "authorEra": "宋"
+      }
+    ]
+  },
+  "GJ_016": {
+    "people": [
+      {
+        "id": "GJREL_0240",
+        "entryId": "GJ_016",
+        "kind": "人物",
+        "targetName": "徐渭",
+        "sourceIds": [
+          "TXT_428"
+        ],
+        "evidenceIds": [
+          "EV2-102",
+          "EV2-066"
+        ],
+        "evidenceQuote": "香烟六首\n\n徐渭\n〔行为上下文另段〕\n午坐焚香枉连岁，香烟妙赏始今朝。龙拿云雾终伤猛，蜃起楼台不暇飘。直上亭亭才伫立，斜飞冉冉忽逍遥。细思绝景双难比，除是钱塘八月潮。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_037"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-240",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "其二全文是香烟审美描写；龙、蜃、钱塘潮为比拟，非实际动物材料或固定烟型。",
+        "round2Target": "PER_037",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-066",
+        "sid": "TXT_428",
+        "authorAndRole": "徐渭",
+        "authorEra": "明"
+      },
+      {
+        "id": "EV2-102",
+        "sid": "TXT_428",
+        "authorAndRole": "徐渭",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_017": {
+    "people": [
+      {
+        "id": "GJREL_0184",
+        "entryId": "GJ_017",
+        "kind": "人物",
+        "targetName": "沈复",
+        "sourceIds": [
+          "TXT_410"
+        ],
+        "evidenceIds": [
+          "EV2-094",
+          "EV2-050"
+        ],
+        "evidenceQuote": "←  | 卷一 闺房记乐  | 浮生六记\n卷二 闲情记趣\n作者：沈复  | 卷三 坎坷记愁\n〔行为上下文另段〕\n静室焚香，闲中雅趣。芸尝以沉速等香，于饭镢蒸透，在炉上设一铜丝架，离火中寸许，徐徐烘之，其香幽韵而无烟。",
+        "relationType": "生活自述的记录者",
+        "targetEntityIds": [
+          "PER_025"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-184",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "沈复记录陈芸隔火烘香；铜丝架明确，沉速是历史合称，不拆成确定配方。",
+        "round2Target": "PER_025",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0185",
+        "entryId": "GJ_017",
+        "kind": "人物",
+        "targetName": "陈芸",
+        "sourceIds": [
+          "TXT_410"
+        ],
+        "evidenceIds": [
+          "EV2-094",
+          "EV2-050"
+        ],
+        "evidenceQuote": "←  | 卷一 闺房记乐  | 浮生六记\n卷二 闲情记趣\n作者：沈复  | 卷三 坎坷记愁\n〔行为上下文另段〕\n静室焚香，闲中雅趣。芸尝以沉速等香，于饭镢蒸透，在炉上设一铜丝架，离火中寸许，徐徐烘之，其香幽韵而无烟。",
+        "relationType": "隔火用香行为人",
+        "targetEntityIds": [
+          "PER_026"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-185",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "沈复记录陈芸隔火烘香；铜丝架明确，沉速是历史合称，不拆成确定配方。",
+        "round2Target": "PER_026",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-050",
+        "sid": "TXT_410",
+        "authorAndRole": "沈复",
+        "authorEra": "清"
+      },
+      {
+        "id": "EV2-094",
+        "sid": "TXT_410",
+        "authorAndRole": "沈复",
+        "authorEra": "清"
+      },
+      {
+        "id": "EV2-106",
+        "sid": "TXT_410",
+        "authorAndRole": "沈复",
+        "authorEra": "清"
+      }
+    ]
+  },
+  "GJ_018": {
+    "people": [
+      {
+        "id": "GJREL_0122",
+        "entryId": "GJ_018",
+        "kind": "人物",
+        "targetName": "杨万里",
+        "sourceIds": [
+          "TXT_390"
+        ],
+        "evidenceIds": [
+          "EV2-032"
+        ],
+        "evidenceQuote": "焚香\n\n杨廷秀\n\n琢瓷作鼎碧于水，削银为叶轻如纸。不文不武火力均，闭阁下帘风不起。诗人自炷古龙涎，但令有香不见烟。素馨欲开末利折，底迅龙涎和檀栈。平生饱食山村味，不料此香殊妩媚。呼儿急取蒸木犀，却作书生真富贵。\n〔行为上下文另段〕\n焚香\n\n杨廷秀\n\n琢瓷作鼎碧于水，削银为叶轻如纸。不文不武火力均，闭阁下帘风不起。诗人自炷古龙涎，但令有香不见烟。素馨欲开末利折，底迅龙涎和檀栈。平生饱食山村味，不料此香殊妩媚。呼儿急取蒸木犀，却作书生真富贵。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_009"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-122",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "完整末联支持取蒸木犀。古龙涎为香品名；素馨末利是比香，不能列成实际配料。",
+        "round2Target": "PER_009",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-032",
+        "sid": "TXT_390",
+        "authorAndRole": "杨万里（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      }
+    ]
+  },
+  "GJ_019": {
+    "people": [
+      {
+        "id": "GJREL_0251",
+        "entryId": "GJ_019",
+        "kind": "人物",
+        "targetName": "高道素",
+        "sourceIds": [
+          "TXT_431"
+        ],
+        "evidenceIds": [
+          "EV2-071"
+        ],
+        "evidenceQuote": "左边幅有高道素识云：戊午元日，焚香暖翠新居，雨霰萧萧，松寒梅冻，检宋梓陶征士集读一过，展云林春山卷，试李廷圭墨、澄泥砚、枣心笔，因记。\n〔行为上下文另段〕\n左边幅有高道素识云：戊午元日，焚香暖翠新居，雨霰萧萧，松寒梅冻，检宋梓陶征士集读一过，展云林春山卷，试李廷圭墨、澄泥砚、枣心笔，因记。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_039"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-251",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "高道素款识明确读陶集、展倪画和试墨；李廷圭墨是墨品，不等于焚香材料。",
+        "round2Target": "PER_039",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-071",
+        "sid": "TXT_431",
+        "authorAndRole": "张照、梁诗正等编；高道素款识",
+        "authorEra": "清（史书/著录编者）；明（所记人物或款识者）"
+      }
+    ]
+  },
+  "GJ_020": {
+    "people": [
+      {
+        "id": "GJREL_0207",
+        "entryId": "GJ_020",
+        "kind": "人物",
+        "targetName": "苏轼",
+        "sourceIds": [
+          "TXT_417"
+        ],
+        "evidenceIds": [
+          "EV2-056"
+        ],
+        "evidenceQuote": "南岭过云开紫翠，北江飞雨送凄凉。\n酒醒梦回春尽日，闭门隐几坐烧香。\n门外橘花犹的皪，墙头荔子已斓斑。\n树暗草深人静处，卷帘攲枕卧看山。\n〔行为上下文另段〕\n南岭过云开紫翠，北江飞雨送凄凉。\n酒醒梦回春尽日，闭门隐几坐烧香。\n门外橘花犹的皪，墙头荔子已斓斑。\n树暗草深人静处，卷帘攲枕卧看山。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_002"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-207",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "二首分开；橘花、荔子属门外景物，不是烧香配方。",
+        "round2Target": "PER_002",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-056",
+        "sid": "TXT_417",
+        "authorAndRole": "苏轼",
+        "authorEra": "北宋"
+      }
+    ]
+  },
+  "GJ_021": {
+    "people": [
+      {
+        "id": "GJREL_0166",
+        "entryId": "GJ_021",
+        "kind": "人物",
+        "targetName": "周邦彦",
+        "sourceIds": [
+          "TXT_404"
+        ],
+        "evidenceIds": [
+          "EV2-090",
+          "EV2-044"
+        ],
+        "evidenceQuote": "|  | 苏幕遮\n作者：周邦彦　北宋  |\n本作品收录于《清真集》\n〔行为上下文另段〕\n燎沉香，消溽暑。\n鸟雀呼晴，侵晓窥檐语。叶上初阳干宿雨。\n水面清圆，一一风荷举。\n故乡遥，何日去。\n家住吴门，久作长安旅。五月渔郎相忆否？\n小楫轻舟，梦入芙蓉浦。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_021"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-166",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "词中夏暑燎沉香；消溽暑是原词意，不能作降温或心理疗效。",
+        "round2Target": "PER_021",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-044",
+        "sid": "TXT_404",
+        "authorAndRole": "周邦彦",
+        "authorEra": "北宋"
+      },
+      {
+        "id": "EV2-090",
+        "sid": "TXT_404",
+        "authorAndRole": "周邦彦",
+        "authorEra": "北宋"
+      }
+    ]
+  },
+  "GJ_022": {
+    "people": [],
+    "credits": [
+      {
+        "id": "EV2-012",
+        "sid": "TXT_243",
+        "authorAndRole": "周嘉胄（编纂）",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_023": {
+    "people": [
+      {
+        "id": "GJREL_0218",
+        "entryId": "GJ_023",
+        "kind": "人物",
+        "targetName": "倪瓒",
+        "sourceIds": [
+          "TXT_420"
+        ],
+        "evidenceIds": [
+          "EV2-059"
+        ],
+        "evidenceQuote": "倪元镇秋林野兴图咏：余既与小山作秋林野兴图，九月中小山携以索题。忆八月望日经锄斋木犀盛开，因赋下韵。今年自春徂秋，无一日有好兴味，仅赋此一长句，录左方：「政喜秋生研席凉，卷帘微露净琴张。林扉洞户发新兴，翠雨黄云笼远床。竹粉因风晴靡靡，杉幢承月夜苍苍。焚香底用添金鸭，落蕊仍宜副枕囊。己卯秋九月十四日云林生倪瓒。」\n〔行为上下文另段〕\n倪元镇秋林野兴图咏：余既与小山作秋林野兴图，九月中小山携以索题。忆八月望日经锄斋木犀盛开，因赋下韵。今年自春徂秋，无一日有好兴味，仅赋此一长句，录左方：「政喜秋生研席凉，卷帘微露净琴张。林扉洞户发新兴，翠雨黄云笼远床。竹粉因风晴靡靡，杉幢承月夜苍苍。焚香底用添金鸭，落蕊仍宜副枕囊。己卯秋九月十四日云林生倪瓒。」",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_030"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-218",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "木犀为环境花香，末联反问何须炉香；原库非连续拼接恢复全诗，不认倪瓒焚木犀。",
+        "round2Target": "PER_030",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-059",
+        "sid": "TXT_420",
+        "authorAndRole": "张丑编；倪瓒题咏",
+        "authorEra": "明；题咏为元"
+      }
+    ]
+  },
+  "GJ_024": {
+    "people": [
+      {
+        "id": "GJREL_0141",
+        "entryId": "GJ_024",
+        "kind": "人物",
+        "targetName": "李清照",
+        "sourceIds": [
+          "TXT_397"
+        ],
+        "evidenceIds": [
+          "EV2-085",
+          "EV2-037"
+        ],
+        "evidenceQuote": "|  | 醉花阴\n作者：李清照　宋  |\n〔行为上下文另段〕\n醉花阴 (薄雾浓云愁永昼)\n\n[编辑]\n\n薄雾浓云一作「雰」愁永昼，瑞脑销金一作「香」兽。佳一作「时」节又重阳，玉一作「寳」枕纱厨，半夜凉初一作「愁初」，一作「秋初」，一作「秋先」透。\n东篱把酒一作「菊」黄昏后，有暗香盈袖。莫道不销魂，帘卷西风，人比一作「似」黄花瘦。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_015"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-141",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "词境重阳愁思；瑞脑按历史词名保留，金兽为词中炉形意象；不写成李清照日常固定偏好。",
+        "round2Target": "PER_015",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-037",
+        "sid": "TXT_397",
+        "authorAndRole": "李清照",
+        "authorEra": "宋"
+      },
+      {
+        "id": "EV2-085",
+        "sid": "TXT_397",
+        "authorAndRole": "李清照",
+        "authorEra": "宋"
+      }
+    ]
+  },
+  "GJ_025": {
+    "people": [
+      {
+        "id": "GJREL_0200",
+        "entryId": "GJ_025",
+        "kind": "人物",
+        "targetName": "陆游",
+        "sourceIds": [
+          "TXT_415"
+        ],
+        "evidenceIds": [
+          "EV2-054"
+        ],
+        "evidenceQuote": "冬夜聴雨戯作二首\n　　少年交友尽豪英妙理时时得细评老去同叅惟夜雨焚香卧聴画帘声\n〔行为上下文另段〕\n冬夜聴雨戯作二首\n　　少年交友尽豪英妙理时时得细评老去同叅惟夜雨焚香卧聴画帘声",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_001"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-200",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "其一全诗支持夜雨卧听；画帘不是赏画，不能标夜读。",
+        "round2Target": "PER_001",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-054",
+        "sid": "TXT_415",
+        "authorAndRole": "陆游",
+        "authorEra": "南宋"
+      }
+    ]
+  },
+  "GJ_026": {
+    "people": [
+      {
+        "id": "GJREL_0105",
+        "entryId": "GJ_026",
+        "kind": "人物",
+        "targetName": "苏轼",
+        "sourceIds": [
+          "TXT_385"
+        ],
+        "evidenceIds": [
+          "EV2-024"
+        ],
+        "evidenceQuote": "印香　　　　　　　　　　　东　坡子由生日以檀香观音像及新合印香银篆盘为夀\n　　栴檀婆律海外芬西山老脐柏所薰香螺脱黡来相群能结缥缈风中云一灯如萤起微焚何时度尽缪篆纹缭绕无穷合复分緜緜浮空散氤氲东坡持是夀夘君君少与我师皇坟旁资老耼释迦文共厄中年〔网页图字未辨〕蝇蚊晚遇斯须何足云君方论道承华勋我亦旗鼔严中军国恩未报敢不勤但愿不为世所醺尔来白发不可耘问君何时返乡枌收拾散亡理放纷此心实与香俱焄闻思大士应已闻\n〔行为上下文另段〕\n印香　　　　　　　　　　　东　坡子由生日以檀香观音像及新合印香银篆盘为夀\n　　栴檀婆律海外芬西山老脐柏所薰香螺脱黡来相群能结缥缈风中云一灯如萤起微焚何时度尽缪篆纹缭绕无穷合复分緜緜浮空散氤氲东坡持是夀夘君君少与我师皇坟旁资老耼释迦文共厄中年〔网页图字未辨〕蝇蚊晚遇斯须何足云君方论道承华勋我亦旗鼔严中军国恩未报敢不勤但愿不为世所醺尔来白发不可耘问君何时返乡枌收拾散亡理放纷此心实与香俱焄闻思大士应已闻",
+        "relationType": "题诗赠礼者",
+        "targetEntityIds": [
+          "PER_002"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-105",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "檀香观音像为赠礼材质；印香为另一礼物。删除檀香一定入印香或苏轼亲手合制推断。",
+        "round2Target": "PER_002",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0106",
+        "entryId": "GJ_026",
+        "kind": "人物",
+        "targetName": "苏辙",
+        "sourceIds": [
+          "TXT_385"
+        ],
+        "evidenceIds": [
+          "EV2-024"
+        ],
+        "evidenceQuote": "印香　　　　　　　　　　　东　坡子由生日以檀香观音像及新合印香银篆盘为夀\n　　栴檀婆律海外芬西山老脐柏所薰香螺脱黡来相群能结缥缈风中云一灯如萤起微焚何时度尽缪篆纹缭绕无穷合复分緜緜浮空散氤氲东坡持是夀夘君君少与我师皇坟旁资老耼释迦文共厄中年〔网页图字未辨〕蝇蚊晚遇斯须何足云君方论道承华勋我亦旗鼔严中军国恩未报敢不勤但愿不为世所醺尔来白发不可耘问君何时返乡枌收拾散亡理放纷此心实与香俱焄闻思大士应已闻\n〔行为上下文另段〕\n印香　　　　　　　　　　　东　坡子由生日以檀香观音像及新合印香银篆盘为夀\n　　栴檀婆律海外芬西山老脐柏所薰香螺脱黡来相群能结缥缈风中云一灯如萤起微焚何时度尽缪篆纹缭绕无穷合复分緜緜浮空散氤氲东坡持是夀夘君君少与我师皇坟旁资老耼释迦文共厄中年〔网页图字未辨〕蝇蚊晚遇斯须何足云君方论道承华勋我亦旗鼔严中军国恩未报敢不勤但愿不为世所醺尔来白发不可耘问君何时返乡枌收拾散亡理放纷此心实与香俱焄闻思大士应已闻",
+        "relationType": "子由／受赠者",
+        "targetEntityIds": [
+          "PER_006"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-106",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "檀香观音像为赠礼材质；印香为另一礼物。删除檀香一定入印香或苏轼亲手合制推断。",
+        "round2Target": "PER_006",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-024",
+        "sid": "TXT_385",
+        "authorAndRole": "苏轼（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      },
+      {
+        "id": "EV2-025",
+        "sid": "TXT_385",
+        "authorAndRole": "苏轼（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      }
+    ]
+  },
+  "GJ_027": {
+    "people": [
+      {
+        "id": "GJREL_0126",
+        "entryId": "GJ_027",
+        "kind": "人物",
+        "targetName": "颜博文",
+        "sourceIds": [
+          "TXT_391"
+        ],
+        "evidenceIds": [
+          "EV2-033"
+        ],
+        "evidenceQuote": "觅香\n\n颜博文\n\n王希深合和新香，烟气清洒，不类寻常等，可以为道人，开笔端消息。\n\n玉水沉沉影，铜炉袅袅烟。为思丹凤髓，不爱老龙涎。皂帽真闲客，黄衣小病仙。定知云屋下，绣被有人眠。\n〔行为上下文另段〕\n觅香\n\n颜博文\n\n王希深合和新香，烟气清洒，不类寻常等，可以为道人，开笔端消息。\n\n玉水沉沉影，铜炉袅袅烟。为思丹凤髓，不爱老龙涎。皂帽真闲客，黄衣小病仙。定知云屋下，绣被有人眠。",
+        "relationType": "题咏作者",
+        "targetEntityIds": [
+          "PER_011"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-126",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "王希深合和新香，颜博文题咏；觅香不是已发生赠礼证明，场景降为合香题咏与交往语境。",
+        "round2Target": "PER_011",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0127",
+        "entryId": "GJ_027",
+        "kind": "人物",
+        "targetName": "王希深",
+        "sourceIds": [
+          "TXT_391"
+        ],
+        "evidenceIds": [
+          "EV2-033"
+        ],
+        "evidenceQuote": "觅香\n\n颜博文\n\n王希深合和新香，烟气清洒，不类寻常等，可以为道人，开笔端消息。\n\n玉水沉沉影，铜炉袅袅烟。为思丹凤髓，不爱老龙涎。皂帽真闲客，黄衣小病仙。定知云屋下，绣被有人眠。\n〔行为上下文另段〕\n觅香\n\n颜博文\n\n王希深合和新香，烟气清洒，不类寻常等，可以为道人，开笔端消息。\n\n玉水沉沉影，铜炉袅袅烟。为思丹凤髓，不爱老龙涎。皂帽真闲客，黄衣小病仙。定知云屋下，绣被有人眠。",
+        "relationType": "合香者",
+        "targetEntityIds": [
+          "PER_010"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-127",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "王希深合和新香，颜博文题咏；觅香不是已发生赠礼证明，场景降为合香题咏与交往语境。",
+        "round2Target": "PER_010",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-033",
+        "sid": "TXT_391",
+        "authorAndRole": "颜博文（篇作者）；陈敬（香谱选录）",
+        "authorEra": "宋（篇作者）；陈敬编纂依书题宋"
+      }
+    ]
+  },
+  "GJ_028": {
+    "people": [
+      {
+        "id": "GJREL_0177",
+        "entryId": "GJ_028",
+        "kind": "人物",
+        "targetName": "苏轼",
+        "sourceIds": [
+          "TXT_407"
+        ],
+        "evidenceIds": [
+          "EV2-093",
+          "EV2-047"
+        ],
+        "evidenceQuote": "|  | 端午遍游诸寺得禅字\n作者：苏轼　北宋  |\n本作品收录于《东坡全集‎》\n〔行为上下文另段〕\n肩舆任所适，遇胜辄留连。\n焚香引幽步，酌茗开静筵。\n微雨止还作，小窗幽更妍。\n盆山不见日，草木自苍然。\n忽登最高塔，眼界穷大千。\n卞峰照城郭，震泽浮云天。\n深沈既可喜，旷荡亦所便。\n幽寻未云毕，墟落生晚烟。\n归来记所历，耿耿清不眠。\n道人亦未寝，孤灯同夜禅。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_002"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-177",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "诗中端午游寺酌茗，不指定香材。",
+        "round2Target": "PER_002",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-047",
+        "sid": "TXT_407",
+        "authorAndRole": "苏轼",
+        "authorEra": "北宋"
+      },
+      {
+        "id": "EV2-093",
+        "sid": "TXT_407",
+        "authorAndRole": "苏轼",
+        "authorEra": "北宋"
+      }
+    ]
+  },
+  "GJ_029": {
+    "people": [
+      {
+        "id": "GJREL_0214",
+        "entryId": "GJ_029",
+        "kind": "人物",
+        "targetName": "文徵明",
+        "sourceIds": [
+          "TXT_419"
+        ],
+        "evidenceIds": [
+          "EV2-058"
+        ],
+        "evidenceQuote": "素笺本，行书七言律诗十首。款识云：久雨新霁，情思爽然，焚香煮茶，亦人间快事也。有粉笺一卷，素洁可爱，援笔漫录杂咏，值丽卿至，即与持去，不足供展阅耳。征明。下有文征明印、征仲二印。卷前有停云、惟庚寅、吾以降、玉兰堂三印。卷后有留余堂记、四明朱氏收藏图书记二印。押缝有玉兰堂印二。卷高七寸九分，广八尺三分。明董其昌书李白诗一卷\n〔行为上下文另段〕\n素笺本，行书七言律诗十首。款识云：久雨新霁，情思爽然，焚香煮茶，亦人间快事也。有粉笺一卷，素洁可爱，援笔漫录杂咏，值丽卿至，即与持去，不足供展阅耳。征明。下有文征明印、征仲二印。卷前有停云、惟庚寅、吾以降、玉兰堂三印。卷后有留余堂记、四明朱氏收藏图书记二印。押缝有玉兰堂印二。卷高七寸九分，广八尺三分。明董其昌书李白诗一卷",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_018"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-214",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "清代著录引明文徵明款识；雨霁焚香煮茶及漫录杂咏可并列，不指定香材。",
+        "round2Target": "PER_018",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-058",
+        "sid": "TXT_419",
+        "authorAndRole": "张照、梁诗正等编；文徵明款识",
+        "authorEra": "清（史书/著录编者）；明（所记人物或款识者）"
+      }
+    ]
+  },
+  "GJ_030": {
+    "people": [
+      {
+        "id": "GJREL_0243",
+        "entryId": "GJ_030",
+        "kind": "人物",
+        "targetName": "文徵明",
+        "sourceIds": [
+          "TXT_429"
+        ],
+        "evidenceIds": [
+          "EV2-067"
+        ],
+        "evidenceQuote": "真赏斋铭。\n真赏斋者，吾友华中甫氏，藏图书之室也。中甫端靖喜学，尤喜古法书图画、古今石刻及鼎彝器物。家本温厚，菑畬所入足以裕。而君于声欲色服用一不留意，而惟图史之癖，精鉴博识，得之心而写于目，每并金悬购，故所蓄咸不下乙品。自弱冠抵今，垂四十年，志不少怠。坐是家稍落，勿恤而弥勤。征明雅同所好，岁辄过之。室庐靓深，庋阁精好，䜩笑之余，焚香设茗，手发所藏，玉轴锦标，烂然溢目，棬舒品骘，喜见眉睫。法书之珍，有钟太傅荐季直表，王右军袁生帖、虞永兴汝南公主墓铭起草、王方庆通天进帖、颜鲁公刘中使帖、徐季海绢书道经，皆魏晋、唐贤剧迹，宋元以下不论也。金石有周穆王𭐀山古刻、蔡中郎石经残本、淳化帖初刻、定武兰亭，下至黄庭、乐毅、洛神、东方昼赞刻诸则，其次也。图书器物抑又次焉，然皆不下百数。于戏富矣！然今江南收藏之家，岂无君者？而真赝杂出，精驳间存，不过夸示文物，取悦俗目耳。此米海岳所谓资力有余，假耳目于人意作标表者，是乌知所好哉？若夫缇缃拾袭，护惜如头目，知所好矣，而赏则未也。陈列抚摩，扬榷探竟，知所赏矣，而或不出性真，必如欧阳子之于金石，米老之于图书，斯无间然。欧公云：吾性颛而嗜古，于世人之所贪者，皆无欲于其间，故得一其所好玩而老焉。米云：吾愿为蠹书鱼游，金题玉躞而不为害。此其好尚之笃实，赏识之真，孰得而间哉？中甫殆是类也。铭曰：\n〔行为上下文另段〕\n真赏斋铭。\n真赏斋者，吾友华中甫氏，藏图书之室也。中甫端靖喜学，尤喜古法书图画、古今石刻及鼎彝器物。家本温厚，菑畬所入足以裕。而君于声欲色服用一不留意，而惟图史之癖，精鉴博识，得之心而写于目，每并金悬购，故所蓄咸不下乙品。自弱冠抵今，垂四十年，志不少怠。坐是家稍落，勿恤而弥勤。征明雅同所好，岁辄过之。室庐靓深，庋阁精好，䜩笑之余，焚香设茗，手发所藏，玉轴锦标，烂然溢目，棬舒品骘，喜见眉睫。法书之珍，有钟太傅荐季直表，王右军袁生帖、虞永兴汝南公主墓铭起草、王方庆通天进帖、颜鲁公刘中使帖、徐季海绢书道经，皆魏晋、唐贤剧迹，宋元以下不论也。金石有周穆王𭐀山古刻、蔡中郎石经残本、淳化帖初刻、定武兰亭，下至黄庭、乐毅、洛神、东方昼赞刻诸则，其次也。图书器物抑又次焉，然皆不下百数。于戏富矣！然今江南收藏之家，岂无君者？而真赝杂出，精驳间存，不过夸示文物，取悦俗目耳。此米海岳所谓资力有余，假耳目于人意作标表者，是乌知所好哉？若夫缇缃拾袭，护惜如头目，知所好矣，而赏则未也。陈列抚摩，扬榷探竟，知所赏矣，而或不出性真，必如欧阳子之于金石，米老之于图书，斯无间然。欧公云：吾性颛而嗜古，于世人之所贪者，皆无欲于其间，故得一其所好玩而老焉。米云：吾愿为蠹书鱼游，金题玉躞而不为害。此其好尚之笃实，赏识之真，孰得而间哉？中甫殆是类也。铭曰：",
+        "relationType": "访友叙述者",
+        "targetEntityIds": [
+          "PER_018"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-243",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "文徵明记友人华中甫斋中赏藏；不能直接写为文徵明本人制香。识典䜩笑与原库宴谈分版本。",
+        "round2Target": "PER_018",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0244",
+        "entryId": "GJ_030",
+        "kind": "人物",
+        "targetName": "华中甫",
+        "sourceIds": [
+          "TXT_429"
+        ],
+        "evidenceIds": [
+          "EV2-067"
+        ],
+        "evidenceQuote": "真赏斋铭。\n真赏斋者，吾友华中甫氏，藏图书之室也。中甫端靖喜学，尤喜古法书图画、古今石刻及鼎彝器物。家本温厚，菑畬所入足以裕。而君于声欲色服用一不留意，而惟图史之癖，精鉴博识，得之心而写于目，每并金悬购，故所蓄咸不下乙品。自弱冠抵今，垂四十年，志不少怠。坐是家稍落，勿恤而弥勤。征明雅同所好，岁辄过之。室庐靓深，庋阁精好，䜩笑之余，焚香设茗，手发所藏，玉轴锦标，烂然溢目，棬舒品骘，喜见眉睫。法书之珍，有钟太傅荐季直表，王右军袁生帖、虞永兴汝南公主墓铭起草、王方庆通天进帖、颜鲁公刘中使帖、徐季海绢书道经，皆魏晋、唐贤剧迹，宋元以下不论也。金石有周穆王𭐀山古刻、蔡中郎石经残本、淳化帖初刻、定武兰亭，下至黄庭、乐毅、洛神、东方昼赞刻诸则，其次也。图书器物抑又次焉，然皆不下百数。于戏富矣！然今江南收藏之家，岂无君者？而真赝杂出，精驳间存，不过夸示文物，取悦俗目耳。此米海岳所谓资力有余，假耳目于人意作标表者，是乌知所好哉？若夫缇缃拾袭，护惜如头目，知所好矣，而赏则未也。陈列抚摩，扬榷探竟，知所赏矣，而或不出性真，必如欧阳子之于金石，米老之于图书，斯无间然。欧公云：吾性颛而嗜古，于世人之所贪者，皆无欲于其间，故得一其所好玩而老焉。米云：吾愿为蠹书鱼游，金题玉躞而不为害。此其好尚之笃实，赏识之真，孰得而间哉？中甫殆是类也。铭曰：\n〔行为上下文另段〕\n真赏斋铭。\n真赏斋者，吾友华中甫氏，藏图书之室也。中甫端靖喜学，尤喜古法书图画、古今石刻及鼎彝器物。家本温厚，菑畬所入足以裕。而君于声欲色服用一不留意，而惟图史之癖，精鉴博识，得之心而写于目，每并金悬购，故所蓄咸不下乙品。自弱冠抵今，垂四十年，志不少怠。坐是家稍落，勿恤而弥勤。征明雅同所好，岁辄过之。室庐靓深，庋阁精好，䜩笑之余，焚香设茗，手发所藏，玉轴锦标，烂然溢目，棬舒品骘，喜见眉睫。法书之珍，有钟太傅荐季直表，王右军袁生帖、虞永兴汝南公主墓铭起草、王方庆通天进帖、颜鲁公刘中使帖、徐季海绢书道经，皆魏晋、唐贤剧迹，宋元以下不论也。金石有周穆王𭐀山古刻、蔡中郎石经残本、淳化帖初刻、定武兰亭，下至黄庭、乐毅、洛神、东方昼赞刻诸则，其次也。图书器物抑又次焉，然皆不下百数。于戏富矣！然今江南收藏之家，岂无君者？而真赝杂出，精驳间存，不过夸示文物，取悦俗目耳。此米海岳所谓资力有余，假耳目于人意作标表者，是乌知所好哉？若夫缇缃拾袭，护惜如头目，知所好矣，而赏则未也。陈列抚摩，扬榷探竟，知所赏矣，而或不出性真，必如欧阳子之于金石，米老之于图书，斯无间然。欧公云：吾性颛而嗜古，于世人之所贪者，皆无欲于其间，故得一其所好玩而老焉。米云：吾愿为蠹书鱼游，金题玉躞而不为害。此其好尚之笃实，赏识之真，孰得而间哉？中甫殆是类也。铭曰：",
+        "relationType": "斋主及藏品提供者",
+        "targetEntityIds": [],
+        "targetConceptId": "GJTAG_224",
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-244",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "文徵明记友人华中甫斋中赏藏；不能直接写为文徵明本人制香。识典䜩笑与原库宴谈分版本。",
+        "round2Target": "未建正式PER_ID",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "称谓保留"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-067",
+        "sid": "TXT_429",
+        "authorAndRole": "文徵明",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_031": {
+    "people": [
+      {
+        "id": "GJREL_0189",
+        "entryId": "GJ_031",
+        "kind": "人物",
+        "targetName": "沈复",
+        "sourceIds": [
+          "TXT_411"
+        ],
+        "evidenceIds": [
+          "EV2-095",
+          "EV2-051"
+        ],
+        "evidenceQuote": "←  | 卷一 闺房记乐  | 浮生六记\n卷二 闲情记趣\n作者：沈复  | 卷三 坎坷记愁\n〔行为上下文另段〕\n萧爽楼有四忌：谈官宦升迁、公廨时事、八股时文、看牌掷色，有犯必罚酒五厅。有四取：慷慨豪爽、风流蕴藉、落拓不羁、澄静缄默。长夏无事，考对为会，每会八人，每人各携青蚨二百。先拈阄，得第一者为主者，关防别座，第二者为誊录，亦就座，馀作举子，各于誊录处取纸一条，盖用印章。主考出五七言各一句，刻香为限，行立构思，不准交头私语，对就后投入一匣，方许就座。各人交卷毕，誊录启匣，并录一册，转呈主考，以杜徇私。十六对中取七言三联，五言三联。六联中取第一者即为后任主考，第二者为誊录，每人有两联不取者罚钱二十文，取一联者免罚十文，过限者倍罚。一场，主考得香钱百文。一日可十场，积钱千文，酒资大畅矣。惟芸议为官卷，准坐而构思。",
+        "relationType": "记述及参与考对者",
+        "targetEntityIds": [
+          "PER_025"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-189",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "八人长夏考对、刻香为限；陈芸官卷可坐着构思，不是主考，也不证明香材种类。",
+        "round2Target": "PER_025",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0190",
+        "entryId": "GJ_031",
+        "kind": "人物",
+        "targetName": "陈芸",
+        "sourceIds": [
+          "TXT_411"
+        ],
+        "evidenceIds": [
+          "EV2-095",
+          "EV2-051"
+        ],
+        "evidenceQuote": "←  | 卷一 闺房记乐  | 浮生六记\n卷二 闲情记趣\n作者：沈复  | 卷三 坎坷记愁\n〔行为上下文另段〕\n萧爽楼有四忌：谈官宦升迁、公廨时事、八股时文、看牌掷色，有犯必罚酒五厅。有四取：慷慨豪爽、风流蕴藉、落拓不羁、澄静缄默。长夏无事，考对为会，每会八人，每人各携青蚨二百。先拈阄，得第一者为主者，关防别座，第二者为誊录，亦就座，馀作举子，各于誊录处取纸一条，盖用印章。主考出五七言各一句，刻香为限，行立构思，不准交头私语，对就后投入一匣，方许就座。各人交卷毕，誊录启匣，并录一册，转呈主考，以杜徇私。十六对中取七言三联，五言三联。六联中取第一者即为后任主考，第二者为誊录，每人有两联不取者罚钱二十文，取一联者免罚十文，过限者倍罚。一场，主考得香钱百文。一日可十场，积钱千文，酒资大畅矣。惟芸议为官卷，准坐而构思。",
+        "relationType": "官卷参与者，可坐构思",
+        "targetEntityIds": [
+          "PER_026"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-190",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "八人长夏考对、刻香为限；陈芸官卷可坐着构思，不是主考，也不证明香材种类。",
+        "round2Target": "PER_026",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-051",
+        "sid": "TXT_411",
+        "authorAndRole": "沈复",
+        "authorEra": "清"
+      },
+      {
+        "id": "EV2-095",
+        "sid": "TXT_411",
+        "authorAndRole": "沈复",
+        "authorEra": "清"
+      },
+      {
+        "id": "EV2-107",
+        "sid": "TXT_411",
+        "authorAndRole": "沈复",
+        "authorEra": "清"
+      }
+    ]
+  },
+  "GJ_032": {
+    "people": [
+      {
+        "id": "GJREL_0247",
+        "entryId": "GJ_032",
+        "kind": "人物",
+        "targetName": "赵希鹄",
+        "sourceIds": [
+          "TXT_430"
+        ],
+        "evidenceIds": [
+          "EV2-068"
+        ],
+        "evidenceQuote": "未弹琴先盥手，手泽能腻弦损声，夏月尤甚，惟早晚差凉，宜弄琴。正午炎热，非惟汗污，天气太燥，亦难为弦。若阴凉处无害。焚香惟取香清而烟少者。若浓烟扑鼻，大败佳兴。当用水沈、蓬莱，忌用龙涎、笃耨。\n〔行为上下文另段〕\n未弹琴先盥手，手泽能腻弦损声，夏月尤甚，惟早晚差凉，宜弄琴。正午炎热，非惟汗污，天气太燥，亦难为弦。若阴凉处无害。焚香惟取香清而烟少者。若浓烟扑鼻，大败佳兴。当用水沈、蓬莱，忌用龙涎、笃耨。",
+        "relationType": "规范文本题署作者；不是已实行为主体",
+        "targetEntityIds": [
+          "PER_038"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-247",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "规范建议焚香弹琴，用水沈蓬莱、忌龙涎笃耨；不是赵希鹄生活实录。海山仙馆本与原维基本分别登记。",
+        "round2Target": "PER_038",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-068",
+        "sid": "TXT_430",
+        "authorAndRole": "赵希鹄",
+        "authorEra": "南宋"
+      },
+      {
+        "id": "EV2-069",
+        "sid": "TXT_430",
+        "authorAndRole": "赵希鹄",
+        "authorEra": "南宋"
+      },
+      {
+        "id": "EV2-070",
+        "sid": "TXT_430",
+        "authorAndRole": "赵希鹄",
+        "authorEra": "南宋"
+      }
+    ]
+  },
+  "GJ_033": {
+    "people": [
+      {
+        "id": "GJREL_0233",
+        "entryId": "GJ_033",
+        "kind": "人物",
+        "targetName": "朱熹",
+        "sourceIds": [
+          "TXT_426"
+        ],
+        "evidenceIds": [
+          "EV2-064"
+        ],
+        "evidenceQuote": "秋夕懐子厚二首\n　　雨歇林气爽月华湛遥晖斋居玩物变廓落沧洲期焚香散碧虗抚节陈清诗抗志属云端非君谅谁知\n〔行为上下文另段〕\n秋夕懐子厚二首\n　　雨歇林气爽月华湛遥晖斋居玩物变廓落沧洲期焚香散碧虗抚节陈清诗抗志属云端非君谅谁知",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_036"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-233",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "全篇有雨歇、月华、焚香、清诗及非君；子厚仅用称谓，不擅落实全名。",
+        "round2Target": "PER_036",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      },
+      {
+        "id": "GJREL_0234",
+        "entryId": "GJ_033",
+        "kind": "人物",
+        "targetName": "子厚（称谓）",
+        "sourceIds": [
+          "TXT_426"
+        ],
+        "evidenceIds": [
+          "EV2-064"
+        ],
+        "evidenceQuote": "秋夕懐子厚二首\n　　雨歇林气爽月华湛遥晖斋居玩物变廓落沧洲期焚香散碧虗抚节陈清诗抗志属云端非君谅谁知\n〔行为上下文另段〕\n秋夕懐子厚二首\n　　雨歇林气爽月华湛遥晖斋居玩物变廓落沧洲期焚香散碧虗抚节陈清诗抗志属云端非君谅谁知",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [],
+        "targetConceptId": "GJTAG_223",
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-234",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "全篇有雨歇、月华、焚香、清诗及非君；子厚仅用称谓，不擅落实全名。",
+        "round2Target": "未建正式PER_ID",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "称谓保留"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-064",
+        "sid": "TXT_426",
+        "authorAndRole": "朱熹",
+        "authorEra": "南宋"
+      }
+    ]
+  },
+  "GJ_034": {
+    "people": [
+      {
+        "id": "GJREL_0257",
+        "entryId": "GJ_034",
+        "kind": "人物",
+        "targetName": "朱月莲",
+        "sourceIds": [
+          "TXT_433"
+        ],
+        "evidenceIds": [
+          "EV2-073"
+        ],
+        "evidenceQuote": "苕溪一水隔盈盈，展卷疑通咳唾声，\n\n　　画荻他时酬苦志，颂椒早岁擅才名。\n\n　　苔岑聚首情如昨，花月联吟梦易惊。\n\n　　几度焚香三复诵，雪泥鸿爪咸平生。\n\n　　　　　　　　　　　　　　琴香女史朱月莲题\n〔行为上下文另段〕\n苕溪一水隔盈盈，展卷疑通咳唾声，\n\n　　画荻他时酬苦志，颂椒早岁擅才名。\n\n　　苔岑聚首情如昨，花月联吟梦易惊。\n\n　　几度焚香三复诵，雪泥鸿爪咸平生。\n\n　　　　　　　　　　　　　　琴香女史朱月莲题",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [
+          "PER_040"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-257",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "全诗与朱月莲署名俱在；回忆聚首联吟、焚香反复诵读，不凭邻篇推为悼亡。",
+        "round2Target": "PER_040",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-073",
+        "sid": "TXT_433",
+        "authorAndRole": "朱月莲",
+        "authorEra": "清（朱月莲题词署名）"
+      }
+    ]
+  },
+  "GJ_035": {
+    "people": [
+      {
+        "id": "GJREL_0085",
+        "entryId": "GJ_035",
+        "kind": "人物",
+        "targetName": "梅询",
+        "sourceIds": [
+          "TXT_379"
+        ],
+        "evidenceIds": [
+          "EV2-014"
+        ],
+        "evidenceQuote": "喜香\n\n梅学士询，性喜焚香，其在官所，每晨起，将视事，必焚香两炉，以公服罩之，撮其袖以出。坐定，撒开两袖，郁然满室焚香，时人谓之梅香。\n〔行为上下文另段〕\n喜香\n\n梅学士询，性喜焚香，其在官所，每晨起，将视事，必焚香两炉，以公服罩之，撮其袖以出。坐定，撒开两袖，郁然满室焚香，时人谓之梅香。",
+        "relationType": "被后世记述的熏衣者",
+        "targetEntityIds": [
+          "PER_004"
+        ],
+        "targetConceptId": null,
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-085",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "补完梅询、两炉、公服及官署情节；未见香材名，不补沉香或檀香。",
+        "round2Target": "PER_004",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "实体引用"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-014",
+        "sid": "TXT_379",
+        "authorAndRole": "陈敬（编纂）",
+        "authorEra": "宋"
+      },
+      {
+        "id": "EV2-015",
+        "sid": "TXT_379",
+        "authorAndRole": "陈敬（编纂）",
+        "authorEra": "宋"
+      }
+    ]
+  },
+  "GJ_036": {
+    "people": [],
+    "credits": [
+      {
+        "id": "EV2-003",
+        "sid": "TXT_023",
+        "authorAndRole": "周嘉胄（编纂；据原库同书条目，个别原记录未填）",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_037": {
+    "people": [],
+    "credits": [
+      {
+        "id": "EV2-004",
+        "sid": "TXT_024",
+        "authorAndRole": "周嘉胄（编纂；据原库同书条目，个别原记录未填）",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_038": {
+    "people": [],
+    "credits": [
+      {
+        "id": "EV2-005",
+        "sid": "TXT_045",
+        "authorAndRole": "陈敬（编纂；据卷四题署，仅补书目层）",
+        "authorEra": "宋"
+      }
+    ]
+  },
+  "GJ_039": {
+    "people": [],
+    "credits": [
+      {
+        "id": "EV2-006",
+        "sid": "TXT_048",
+        "authorAndRole": "陈敬（编纂；据卷四题署，仅补书目层）",
+        "authorEra": "宋"
+      }
+    ]
+  },
+  "GJ_040": {
+    "people": [],
+    "credits": [
+      {
+        "id": "EV2-009",
+        "sid": "TXT_153",
+        "authorAndRole": "陈敬（编纂；据卷四题署，仅补书目层）",
+        "authorEra": "宋"
+      }
+    ]
+  },
+  "GJ_041": {
+    "people": [
+      {
+        "id": "GJREL_0076",
+        "entryId": "GJ_041",
+        "kind": "人物",
+        "targetName": "曹操",
+        "sourceIds": [
+          "TXT_199"
+        ],
+        "evidenceIds": [
+          "EV2-010"
+        ],
+        "evidenceQuote": "蘼芜，香草，一名薇芜，似蛇床而香，骚人借以为譬，魏武以藏衣中。\n〔行为上下文另段〕\n蘼芜，香草，一名薇芜，似蛇床而香，骚人借以为譬，魏武以藏衣中。",
+        "relationType": "篇作者／题署，不自动等同用香行为人",
+        "targetEntityIds": [],
+        "targetConceptId": "GJTAG_178",
+        "nature": "历史关系",
+        "polarity": "中性",
+        "active": true,
+        "round2AssociationId": "AS2-076",
+        "purpose": "第二轮语义承接",
+        "academicLimit": "魏武被记为藏衣用蘼芜，不是焚烧，不推出曹操偏好。",
+        "round2Target": "未建正式PER_ID",
+        "countsAsCertainMaterialEntity": false,
+        "entityMappingScope": "称谓保留"
+      }
+    ],
+    "credits": [
+      {
+        "id": "EV2-010",
+        "sid": "TXT_199",
+        "authorAndRole": "周嘉胄（编纂；据原库同书条目，个别原记录未填）",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_042": {
+    "people": [],
+    "credits": [
+      {
+        "id": "EV2-008",
+        "sid": "TXT_111",
+        "authorAndRole": "李时珍（编纂）",
+        "authorEra": "明"
+      }
+    ]
+  },
+  "GJ_043": {
+    "people": [],
+    "credits": [
+      {
+        "id": "EV2-079",
+        "sid": "TXT_257",
+        "authorAndRole": "陈敬（编纂）",
+        "authorEra": "宋"
+      }
+    ]
+  }
+}

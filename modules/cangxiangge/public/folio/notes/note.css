@@ -1,0 +1,221 @@
+.display {
+  transition: filter .42s ease, transform .42s ease;
+}
+.display.is-receded {
+  filter: blur(3px) brightness(.58);
+  transform: scale(.988);
+  pointer-events: none;
+}
+.note-layer[hidden] { display: none; }
+.note-layer {
+  position: fixed;
+  z-index: 10;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  padding: 24px 20px;
+  opacity: 0;
+  transition: opacity .42s ease;
+}
+.note-layer.is-visible { opacity: 1; }
+.note-veil {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 17, 13, .28);
+}
+.note-sheet {
+  position: relative;
+  flex: none;
+  width: min(600px, 74svh, calc(100vw - 40px));
+  aspect-ratio: 1122 / 1402;
+  color: var(--tea-ink);
+  transform: translateY(12px) scale(.99);
+  transition: transform .42s cubic-bezier(.22,.61,.36,1);
+}
+.note-layer.is-visible .note-sheet { transform: translateY(0) scale(1); }
+.note-art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  user-select: none;
+  pointer-events: none;
+}
+.note-masthead {
+  position: absolute;
+  top: 8%;
+  left: 15%;
+  right: 27%;
+  display: flex;
+  justify-content: space-between;
+  color: #786753;
+  font-size: 12px;
+  letter-spacing: .08em;
+  line-height: 1.4;
+}
+.note-identity {
+  position: absolute;
+  top: 16%;
+  left: 15%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.note-identity h2 {
+  margin: 0;
+  color: #4c392d;
+  font-size: clamp(29px, 2vw, 36px);
+  font-weight: 400;
+  letter-spacing: .13em;
+  line-height: 1.1;
+  writing-mode: vertical-rl;
+}
+.note-identity span {
+  margin-top: 15px;
+  color: #85705b;
+  font-size: 11px;
+  letter-spacing: .06em;
+}
+.note-reading {
+  position: absolute;
+  top: 50%;
+  right: 14.5%;
+  bottom: 7.5%;
+  left: 15.5%;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(120, 98, 73, .32) transparent;
+  padding: 0 5px 10px 0;
+}
+.note-reading::-webkit-scrollbar { width: 4px; }
+.note-reading::-webkit-scrollbar-thumb { background: rgba(120, 98, 73, .32); border-radius: 4px; }
+.note-reading:focus-visible { outline: 1px solid rgba(96, 70, 46, .55); outline-offset: 2px; }
+.note-primary[hidden], .reader-view[hidden] { display: none; }
+.note-primary, .reader-view { padding-bottom: 24px; }
+.note-reading section + section { margin-top: 26px; }
+.note-reading h3 {
+  margin: 0 0 8px;
+  color: #4e3c2e;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: .1em;
+}
+.note-reading p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: .02em;
+  line-height: 1.75;
+}
+.note-reading .source-basis {
+  margin-top: 8px;
+  color: #806d59;
+  font-size: 11px;
+  line-height: 1.6;
+}
+.excerpt + .excerpt { margin-top: 22px; }
+.excerpt-heading {
+  margin: 0 0 4px;
+  color: #5c4837;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: .06em;
+}
+.note-reading .excerpt-original {
+  color: #4c392c;
+  font-size: 14px;
+  line-height: 1.85;
+}
+.note-reading .excerpt-locator,
+.note-reading .excerpt-status {
+  color: #806d59;
+  font-size: 11px;
+  line-height: 1.55;
+}
+.note-reading .excerpt-locator { margin-top: 6px; }
+.note-reading .excerpt-interpretation {
+  margin-top: 9px;
+  color: #665341;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.note-reading .excerpt-status { margin-top: 5px; }
+.note-sources ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.note-sources li {
+  margin: 0 0 11px;
+}
+.note-sources a {
+  color: #5d4939;
+  font-size: 14px;
+  text-decoration-color: #aa9477;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: color .2s ease;
+}
+.note-sources a:hover,
+.note-sources a:focus-visible { color: #32241c; }
+.note-sources small {
+  margin-left: 7px;
+  color: #8a7660;
+  font-size: 11px;
+}
+.note-sources .source-outbound { display: inline-block; margin: 4px 0 0 0; font-size: 11px; }
+.note-reading .source-status {
+  margin-top: 9px;
+  color: #806d59;
+  font-size: 11px;
+  letter-spacing: .02em;
+}
+.note-close {
+  position: absolute;
+  right: 14%;
+  top: 7.1%;
+  z-index: 2;
+  padding: 3px 0;
+  border: 0;
+  background: transparent;
+  color: #6b5644;
+  font: 13px var(--study-serif);
+  letter-spacing: .1em;
+  cursor: pointer;
+}
+.note-close:hover,
+.note-close:focus-visible { color: #34251b; text-decoration: underline; text-underline-offset: 4px; }
+.reader-back {
+  margin: 0 0 13px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #604b39;
+  font: 12px var(--study-serif);
+  cursor: pointer;
+}
+.reader-back:hover, .reader-back:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.reader-view .reader-status { color: #806d59; font-size: 11px; }
+.reader-record { margin-top: 20px; }
+.reader-record h4 { margin: 0 0 5px; color: #4f3b2d; font-size: 13px; font-weight: 500; }
+.reader-record .reader-meta { color: #806d59; font-size: 11px; }
+.reader-record .reader-original { margin-top: 7px; }
+.reader-record a { display: inline-block; margin-top: 6px; color: #604b39; font-size: 11px; text-underline-offset: 3px; }
+
+/* Only the former baked-in illustration becomes an independent layer.
+   All V9 content modules, paper bounds and transitions above stay unchanged. */
+.note-illustration-slot { position:absolute; left:36.5%; top:13.5%; width:53%; height:31%; display:flex; align-items:center; justify-content:center; pointer-events:none; }
+.note-illustration { display:block; max-width:100%; max-height:100%; width:auto; height:auto; object-fit:contain; transform:translate(var(--note-art-offset-x,0%),var(--note-art-offset-y,0%)) scale(var(--note-art-scale,1)); pointer-events:none; user-select:none; }
+@media (max-width:800px) {
+  .note-layer { padding:16px 12px; }
+  .note-sheet { width:min(74svh, calc(100vw - 24px)); }
+  .note-reading p { font-size:13px; }
+  .note-masthead { font-size:10px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .display, .note-layer, .note-sheet, .note-sources a { transition:none !important; }
+}

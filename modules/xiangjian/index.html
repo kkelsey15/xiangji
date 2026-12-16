@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>香迹 · 双页香笺</title><link rel="stylesheet" href="style.css"><style>html,body{background:transparent!important}body{margin:0}</style></head><body class="bamboo-art-v2" data-font-scheme="A" data-preview="scene" data-frame="double"><dialog id="card-dialog" aria-label="双页香笺">
+ <div class="viewer">
+  <nav class="toolbar" aria-label="香笺操作"><div class="name-actions"><button id="regenerate">另拟香名</button><button id="edit-toggle" aria-expanded="false">修改香名</button></div><div class="other-actions"><button id="export" class="primary">保存香笺</button><button id="close">关闭</button></div></nav>
+  <form id="rename-form" hidden><label for="custom-name">自题香名</label><input id="custom-name" maxlength="64" autocomplete="off" placeholder="最多32字"><button type="submit">落定</button><button type="button" id="cancel-rename">取消</button><span id="rename-error" role="alert"></span></form>
+  
+  <div class="book" id="book">
+   <article class="paper left-paper" aria-label="艺术收藏香笺"><canvas id="collection" width="1024" height="1536" role="img" aria-label="收藏香笺"></canvas><div id="accessible-left" class="sr-only"></div></article>
+   <article class="paper reading-paper" aria-label="香境寻踪"><h1 id="reading-fixed-heading" class="v21-reading-heading">香境寻踪</h1><svg class="v2-reading-frame" viewBox="0 0 1024 1536" aria-hidden="true"><rect class="outer-frame" x="64.5" y="64.5" width="895" height="1407"/><rect class="inner-frame" x="73.5" y="73.5" width="877" height="1389"/></svg><div class="reading-scroll" id="reading-scroll" tabindex="0"><div id="reading-content"></div></div></article>
+  </div>
+  <p class="viewer-status" id="viewer-status" role="status">左页可收藏，右页可向下阅读。</p>
+  <p class="export-result" id="export-result" hidden><a id="png-download">再次下载</a></p>
+ </div>
+</dialog><script src="data/source.js"></script><script src="data/art-v2.js"></script><script src="data/source-overrides.js"></script><script src="data/art-v22.js"></script><script src="data/reading-v22.js"></script><script src="data/font-coverage.js"></script><script src="engine.js"></script><script src="data/reading-v23.js"></script><script src="data/revisions-v23.js"></script><script src="data/integration-lock.js"></script><script src="release-v23.js"></script><script src="../../integration/publication.js"></script><script src="embedded-app.js"></script>
+</body></html>

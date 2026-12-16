@@ -1,0 +1,3 @@
+/* USE_03 inherits the approved exhibition geometry; only its moving layer is new. */
+.usage-detail-page[data-usage-id="USE_03"] usage-wearing-tassel { position:absolute; display:block; inset:0; pointer-events:none; }
+.usage-detail-page[data-usage-id="USE_03"] usage-wearing-tassel canvas { display:block; width:100%; height:100%; }

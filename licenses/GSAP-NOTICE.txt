@@ -1,0 +1,4 @@
+GSAP 3.15.0
+Copyright GreenSock / Webflow.
+Standard No Charge GSAP License: https://gsap.com/community/standard-license/
+Included bundled proprietary notices are retained. No permission for redistribution as a standalone animation library or competing visual animation builder is asserted.

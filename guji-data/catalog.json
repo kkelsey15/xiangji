@@ -1,0 +1,517 @@
+{
+  "chapters": [
+    {
+      "id": "GJV_01",
+      "volume": "第一卷",
+      "name": "书斋清供",
+      "order": 1,
+      "formalEntryCount": 13,
+      "definition": "读写、藏书、赏画及几席清供"
+    },
+    {
+      "id": "GJV_02",
+      "volume": "第二卷",
+      "name": "闲居静赏",
+      "order": 2,
+      "formalEntryCount": 12,
+      "definition": "闲居感官、物候与静观生活"
+    },
+    {
+      "id": "GJV_03",
+      "volume": "第三卷",
+      "name": "雅集风物",
+      "order": 3,
+      "formalEntryCount": 9,
+      "definition": "赠答、会友、文学交往及艺文建议"
+    },
+    {
+      "id": "GJV_04",
+      "volume": "第四卷",
+      "name": "香俗拾遗",
+      "order": 4,
+      "formalEntryCount": 9,
+      "definition": "人物掌故、佩衣文书、名物及社会生活"
+    }
+  ],
+  "entries": [
+    {
+      "id": "GJ_001",
+      "chapterId": "GJV_01",
+      "order": 1,
+      "title": "正坐读孝经",
+      "peopleAndEra": "岑之敬｜梁陈；姚思廉｜唐代史家",
+      "sourceIds": [
+        "TXT_381",
+        "TXT_382"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_002",
+      "chapterId": "GJV_01",
+      "order": 2,
+      "title": "黄卷临香烟",
+      "peopleAndEra": "曾巩｜北宋",
+      "sourceIds": [
+        "TXT_388",
+        "TXT_389"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_003",
+      "chapterId": "GJV_01",
+      "order": 3,
+      "title": "竹楼读易",
+      "peopleAndEra": "王禹偁｜北宋",
+      "sourceIds": [
+        "TXT_403"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_004",
+      "chapterId": "GJV_01",
+      "order": 4,
+      "title": "春寒读南华",
+      "peopleAndEra": "文徵明｜明",
+      "sourceIds": [
+        "TXT_401"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_005",
+      "chapterId": "GJV_01",
+      "order": 5,
+      "title": "一窗书茶",
+      "peopleAndEra": "陆游｜南宋",
+      "sourceIds": [
+        "TXT_408"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_006",
+      "chapterId": "GJV_01",
+      "order": 6,
+      "title": "闭门抄道书",
+      "peopleAndEra": "陆游｜南宋",
+      "sourceIds": [
+        "TXT_398"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_007",
+      "chapterId": "GJV_01",
+      "order": 7,
+      "title": "落笔有余香",
+      "peopleAndEra": "欧阳通｜唐；周嘉胄｜明代编者",
+      "sourceIds": [
+        "TXT_065"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_008",
+      "chapterId": "GJV_01",
+      "order": 8,
+      "title": "伸纸书白苏",
+      "peopleAndEra": "袁宗道、袁宏道｜明",
+      "sourceIds": [
+        "TXT_421"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_009",
+      "chapterId": "GJV_01",
+      "order": 9,
+      "title": "芸香护书",
+      "peopleAndEra": "陈敬｜香谱题署宋；周嘉胄、李时珍｜明",
+      "sourceIds": [
+        "TXT_128",
+        "TXT_129",
+        "TXT_158",
+        "TXT_159"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_010",
+      "chapterId": "GJV_01",
+      "order": 10,
+      "title": "异书异香之间",
+      "peopleAndEra": "陈继儒｜明",
+      "sourceIds": [
+        "TXT_432"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_011",
+      "chapterId": "GJV_01",
+      "order": 11,
+      "title": "开画逢秋山",
+      "peopleAndEra": "陈与义及伯顺、文纬、大光｜宋",
+      "sourceIds": [
+        "TXT_405"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_012",
+      "chapterId": "GJV_01",
+      "order": 12,
+      "title": "卧游一目千里",
+      "peopleAndEra": "俞弁｜明",
+      "sourceIds": [
+        "TXT_406"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_013",
+      "chapterId": "GJV_01",
+      "order": 13,
+      "title": "几席小山寿",
+      "peopleAndEra": "苏轼、苏辙｜北宋",
+      "sourceIds": [
+        "TXT_383"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_014",
+      "chapterId": "GJV_02",
+      "order": 1,
+      "title": "宝熏十咏",
+      "peopleAndEra": "黄庭坚、贾天锡｜宋",
+      "sourceIds": [
+        "TXT_384"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_015",
+      "chapterId": "GJV_02",
+      "order": 2,
+      "title": "九衢偷闲",
+      "peopleAndEra": "黄庭坚、苏轼｜北宋",
+      "sourceIds": [
+        "TXT_386",
+        "TXT_387"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_016",
+      "chapterId": "GJV_02",
+      "order": 3,
+      "title": "午坐看烟",
+      "peopleAndEra": "徐渭｜明",
+      "sourceIds": [
+        "TXT_428"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_017",
+      "chapterId": "GJV_02",
+      "order": 4,
+      "title": "静室幽韵",
+      "peopleAndEra": "陈芸、沈复｜清",
+      "sourceIds": [
+        "TXT_410"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_018",
+      "chapterId": "GJV_02",
+      "order": 5,
+      "title": "瓷鼎轻烟",
+      "peopleAndEra": "杨万里｜南宋",
+      "sourceIds": [
+        "TXT_390"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_019",
+      "chapterId": "GJV_02",
+      "order": 6,
+      "title": "元日展春山",
+      "peopleAndEra": "高道素｜明；张照、梁诗正等｜清代编者",
+      "sourceIds": [
+        "TXT_431"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_020",
+      "chapterId": "GJV_02",
+      "order": 7,
+      "title": "春尽闭门香",
+      "peopleAndEra": "苏轼｜北宋",
+      "sourceIds": [
+        "TXT_417"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_021",
+      "chapterId": "GJV_02",
+      "order": 8,
+      "title": "风荷晨香",
+      "peopleAndEra": "周邦彦｜北宋",
+      "sourceIds": [
+        "TXT_404"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_022",
+      "chapterId": "GJV_02",
+      "order": 9,
+      "title": "四时花信",
+      "peopleAndEra": "周嘉胄｜明代编者；温子皮｜引文题署",
+      "sourceIds": [
+        "TXT_243"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_023",
+      "chapterId": "GJV_02",
+      "order": 10,
+      "title": "木犀满斋",
+      "peopleAndEra": "倪瓒｜元；张丑｜明代编者",
+      "sourceIds": [
+        "TXT_420"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_024",
+      "chapterId": "GJV_02",
+      "order": 11,
+      "title": "重阳金兽香",
+      "peopleAndEra": "李清照｜宋",
+      "sourceIds": [
+        "TXT_397"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_025",
+      "chapterId": "GJV_02",
+      "order": 12,
+      "title": "冬夜听帘声",
+      "peopleAndEra": "陆游｜南宋",
+      "sourceIds": [
+        "TXT_415"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_026",
+      "chapterId": "GJV_03",
+      "order": 1,
+      "title": "印香为寿",
+      "peopleAndEra": "苏轼、苏辙｜北宋",
+      "sourceIds": [
+        "TXT_385"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_027",
+      "chapterId": "GJV_03",
+      "order": 2,
+      "title": "觅香有新咏",
+      "peopleAndEra": "王希深、颜博文｜宋",
+      "sourceIds": [
+        "TXT_391"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_028",
+      "chapterId": "GJV_03",
+      "order": 3,
+      "title": "端午静筵",
+      "peopleAndEra": "苏轼｜北宋",
+      "sourceIds": [
+        "TXT_407"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_029",
+      "chapterId": "GJV_03",
+      "order": 4,
+      "title": "雨霁茶烟",
+      "peopleAndEra": "文徵明｜明；张照、梁诗正等｜清代编者",
+      "sourceIds": [
+        "TXT_419"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_030",
+      "chapterId": "GJV_03",
+      "order": 5,
+      "title": "真赏斋共赏",
+      "peopleAndEra": "文徵明、华中甫｜明",
+      "sourceIds": [
+        "TXT_429"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_031",
+      "chapterId": "GJV_03",
+      "order": 6,
+      "title": "一炷考诗才",
+      "peopleAndEra": "沈复、陈芸及友朋｜清",
+      "sourceIds": [
+        "TXT_411"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_032",
+      "chapterId": "GJV_03",
+      "order": 7,
+      "title": "月下琴与香",
+      "peopleAndEra": "赵希鹄｜南宋",
+      "sourceIds": [
+        "TXT_430"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_033",
+      "chapterId": "GJV_03",
+      "order": 8,
+      "title": "秋夕寄清诗",
+      "peopleAndEra": "朱熹及诗题所称子厚｜南宋",
+      "sourceIds": [
+        "TXT_426"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_034",
+      "chapterId": "GJV_03",
+      "order": 9,
+      "title": "焚香三复诵",
+      "peopleAndEra": "朱月莲｜清",
+      "sourceIds": [
+        "TXT_433"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_035",
+      "chapterId": "GJV_04",
+      "order": 1,
+      "title": "公服有余香",
+      "peopleAndEra": "梅询｜北宋；陈敬｜香谱编者",
+      "sourceIds": [
+        "TXT_379"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_036",
+      "chapterId": "GJV_04",
+      "order": 2,
+      "title": "告身散檀香",
+      "peopleAndEra": "周嘉胄｜明代编者；记述对象为将相告身",
+      "sourceIds": [
+        "TXT_023"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_037",
+      "chapterId": "GJV_04",
+      "order": 3,
+      "title": "玉响檀香架",
+      "peopleAndEra": "沈阿翘、吴元济｜故事所涉人物；周嘉胄｜明代编者",
+      "sourceIds": [
+        "TXT_024"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_038",
+      "chapterId": "GJV_04",
+      "order": 4,
+      "title": "瑞脑佩衣衿",
+      "peopleAndEra": "陈敬｜香谱编者；记述唐代宫廷贡物",
+      "sourceIds": [
+        "TXT_045"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_039",
+      "chapterId": "GJV_04",
+      "order": 5,
+      "title": "佩饰也留香",
+      "peopleAndEra": "叶庭圭｜被引述者；陈敬｜香谱编者",
+      "sourceIds": [
+        "TXT_048"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_040",
+      "chapterId": "GJV_04",
+      "order": 6,
+      "title": "花露洒衣",
+      "peopleAndEra": "叶庭圭｜被引述者；陈敬｜香谱编者",
+      "sourceIds": [
+        "TXT_153"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_041",
+      "chapterId": "GJV_04",
+      "order": 7,
+      "title": "蘼芜藏衣",
+      "peopleAndEra": "魏武（曹操）｜被记述者；周嘉胄｜明代编者",
+      "sourceIds": [
+        "TXT_199"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_042",
+      "chapterId": "GJV_04",
+      "order": 8,
+      "title": "浴香与梵名",
+      "peopleAndEra": "李时珍｜明",
+      "sourceIds": [
+        "TXT_111"
+      ],
+      "available": true
+    },
+    {
+      "id": "GJ_043",
+      "chapterId": "GJV_04",
+      "order": 9,
+      "title": "一篆记流光",
+      "peopleAndEra": "沈立、吴正仲｜北宋；陈敬｜香谱编者",
+      "sourceIds": [
+        "TXT_257"
+      ],
+      "available": true
+    }
+  ]
+}

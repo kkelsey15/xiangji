@@ -1,0 +1,13 @@
+/* New fourth-topic overlay only; the three accepted topic layouts stay untouched. */
+.usage-detail-page[data-usage-id="USE_04"] usage-clothing-smoke { display:block; position:absolute; inset:0; pointer-events:none; animation:usage-smoke-reveal 1.9s .25s ease-out both; }
+.usage-detail-page[data-usage-id="USE_04"] usage-clothing-smoke canvas { display:block; width:100%; height:100%; }
+/* Keep the close control outside the source reading scroll area. */
+dialog.usage-source-dialog { padding:0; overflow:hidden; }
+.usage-source-dialog #dialog-content { max-height:calc(100svh - 62px); overflow:auto; overscroll-behavior:contain; padding:42px 45px 36px; }
+.usage-source-dialog>.dialog-close { position:absolute; z-index:2; right:15px; top:8px; }
+.usage-source-disclosure { margin-top:24px; padding-bottom:2px; }
+.usage-source-disclosure summary { cursor:pointer; width:fit-content; font-size:13px; line-height:1.8; color:var(--muted); }
+.usage-source-disclosure summary:hover { color:var(--rust); }
+.usage-source-disclosure .usage-source-note { line-height:1.9; }
+@media(max-width:600px) { .usage-source-dialog #dialog-content { padding:39px 25px 30px; } }
+@media(prefers-reduced-motion:reduce) { .usage-detail-page[data-usage-id="USE_04"] usage-clothing-smoke { animation:none; } }

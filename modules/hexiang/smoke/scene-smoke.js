@@ -1,0 +1,8 @@
+/* Original R1.2 flow solver, ordinary monochrome incense only; transparent presentation adapter. */
+(()=>{class SceneSmoke{constructor(scene){this.scene=scene;this.canvas=document.createElement('canvas');this.canvas.width=384;this.canvas.height=512;this.canvas.dataset.sceneSmoke='1';this.elapsed=0;this.acc=0;this.batch=scene.m.batch;this.backend='WebGL二维流体';this.error=null;try{this.engine=new FluidSmoke(this.canvas,192)}catch(e){this.error=e.message;this.canvas=document.createElement('canvas');this.canvas.width=384;this.canvas.height=512;this.canvas.dataset.sceneSmoke='1';this.engine=new CanvasSmoke(this.canvas);this.backend='Canvas兼容';}this.state={theme:'day',color:'plain',density:.8,speed:1,spread:.85};}
+ reset(){this.batch=this.scene.m.batch;this.elapsed=0;this.acc=0;this.engine.reset();}
+ enabled(){return this.scene.m.phase==='complete'&&this.scene.m.doneTransfer;}
+ step(dt){if(this.scene.m.batch!==this.batch){this.batch=this.scene.m.batch;this.elapsed=0;this.acc=0;this.engine.reset();}if(!this.enabled()){if(this.elapsed>0){this.elapsed=0;this.acc=0;this.engine.reset();}return;}this.elapsed+=dt;if(this.elapsed<.45)return;this.acc+=dt;if(this.acc>=1/30){let d=Math.min(this.acc,.05);this.acc=0;this.engine.step(d,this.state,'single');}}
+ draw(g){if(!this.enabled()||this.elapsed<.45)return;let c=this.scene.pos().censer;if(c.alpha<.05)return;g.save();g.globalAlpha=Math.min(1,(this.elapsed-.45)/1.4)*c.alpha;g.drawImage(this.canvas,c.x-170,581-.84*400,340,400);g.restore();}
+ snapshot(){return{enabled:this.enabled(),phase:this.scene.m.phase,backend:this.backend,error:this.error,elapsed:this.elapsed,frames:this.engine.frames,source:[this.scene.pos().censer.x,581],transparent:true,realmPerformance:false};}}
+window.SceneSmoke=SceneSmoke})();

@@ -1,0 +1,13 @@
+/* One lightweight arrow family; the established intro/caption positions remain intact. */
+:root{--switch-ink:#3e5546;--switch-wash:rgba(248,244,224,.78);--switch-edge:rgba(88,105,83,.16)}
+body[data-realm="rain-window"]{--switch-ink:#34525a;--switch-wash:rgba(236,243,239,.82)}
+body[data-realm="pine-gathering"]{--switch-ink:#3b574c;--switch-wash:rgba(241,246,235,.82)}
+body[data-realm="moon-fragrance"]{--switch-ink:#f3f0de;--switch-wash:rgba(45,62,89,.64);--switch-edge:rgba(235,237,235,.24)}
+.scene-directions button[data-scene-direction],.vessel-caption button[data-vessel-direction]{position:relative;display:grid;place-items:center;flex-shrink:0;padding:10px!important;min-width:64px;min-height:72px;width:70px!important;height:82px!important;color:var(--switch-ink)!important;background:none!important;border:0!important;box-shadow:none!important;text-shadow:none!important;pointer-events:auto;cursor:pointer;isolation:isolate;touch-action:manipulation}
+.scene-directions button[data-scene-direction]:before,.vessel-caption button[data-vessel-direction]:before{content:"";position:absolute;z-index:-1;inset:3px -4px;border-radius:50%;background:radial-gradient(ellipse, var(--switch-wash) 0%,var(--switch-wash) 30%,transparent 72%);opacity:.84;transition:opacity .2s ease,transform .25s ease}
+.scene-directions button svg,.vessel-caption button svg{display:block;width:25px;height:39px;overflow:visible;fill:none;stroke:currentColor;stroke-width:2.3;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 1px 1px rgba(35,46,40,.12));transition:transform .22s ease}
+.scene-directions button:hover:before,.vessel-caption button:hover:before{opacity:1;transform:scale(1.08)}
+.scene-directions button:hover svg,.vessel-caption button:hover svg{transform:translateX(var(--arrow-drift,1px))}
+.scene-directions button:focus-visible,.vessel-caption button:focus-visible{outline:1px solid currentColor!important;outline-offset:1px;border-radius:35%!important}
+.vessel-caption button[data-vessel-direction]{width:64px!important;height:76px!important}
+@media(max-width:800px){.scene-directions button[data-scene-direction],.vessel-caption button[data-vessel-direction]{min-width:54px;min-height:64px;width:58px!important;height:70px!important}.scene-directions button svg,.vessel-caption button svg{width:22px;height:34px}}

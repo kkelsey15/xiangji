@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <base href="../cangxiangge/public/folio/">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#34261f" />
+    <title>香木与树皮 · 藏香阁</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./notes/note.css" />
+    <link rel="preload" as="image" href="./notes/assets/fragrance-card-paper-blank.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_002.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_009.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_028.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_034.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_036.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_040.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_047.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_053.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_067.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_077.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_078.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_079.png" />
+    <link rel="preload" as="image" href="./notes/assets/INC_081.png" />
+  </head>
+  <body>
+    <div class="scene-backdrop" aria-hidden="true">
+      <img src="./assets/cabinet-v113.png" alt="" />
+      <div class="scene-dim"></div>
+    </div>
+
+    <main class="display" aria-labelledby="category-title">
+      <button class="folio-close" id="folio-close" type="button">返回香柜</button>
+      <div class="folio" id="folio">
+        <img
+          class="folio-art"
+          id="folio-art"
+          src="./assets/blank-paper.png"
+          alt="六种香材绘于横向展开的古纸上，从右至左为沉香、檀香、降真香、牡丹皮、黄熟香、栈香。"
+          width="2172"
+          height="724"
+          draggable="false"
+        />
+        <div class="illustration-layer" id="illustration-layer" aria-hidden="true"></div>
+        <h1 class="category-title" id="category-title">香木与树皮</h1>
+        <div class="ingredient-areas" id="ingredient-areas" aria-label="六种香材"></div>
+      </div>
+      <p class="reading-cue">轻触香材，展笺阅香。</p>
+      <nav class="folio-pagination" aria-label="折纸翻页">
+        <button id="previous-page" type="button" disabled aria-label="上一页">‹ 上一页</button>
+        <span id="page-indicator" aria-live="polite">一 / 三</span>
+        <button id="next-page" type="button" aria-label="下一页">下一页 ›</button>
+      </nav>
+      <span class="sr-only" id="selection-status" aria-live="polite"></span>
+    </main>
+
+    <section class="note-layer" id="note-layer" role="dialog" aria-modal="true" aria-labelledby="note-title" hidden>
+      <div class="note-veil" id="note-veil" aria-hidden="true"></div>
+      <article class="note-sheet" aria-label="沉香香笺">
+        <img
+          class="note-art"
+          id="note-art"
+          src="./notes/assets/fragrance-card-paper-blank.png"
+          width="1122"
+          height="1402"
+          alt=""
+          draggable="false"
+        />
+        <div class="note-illustration-slot" aria-hidden="true">
+          <img class="note-illustration" id="note-illustration" src="./notes/assets/INC_001.png" alt="" draggable="false" />
+        </div>
+        <div class="note-masthead">
+          <span>藏香阁 · 香材录</span>
+          <span id="note-category">香木与树皮</span>
+        </div>
+        <button class="note-close" id="note-close" type="button">收笺</button>
+        <div class="note-identity">
+          <h2 id="note-title">沉香</h2>
+        </div>
+        <div class="note-reading" id="note-reading" tabindex="0" aria-label="沉香香笺正文，可纵向滚动">
+          <div class="note-primary" id="note-primary">
+            <section class="note-intro" aria-labelledby="intro-title">
+              <h3 id="intro-title">香材小识</h3>
+              <p id="intro-text"></p>
+            </section>
+            <section class="note-excerpts" aria-labelledby="excerpts-title">
+              <h3 id="excerpts-title">古籍拾珍</h3>
+              <div id="excerpt-list"></div>
+            </section>
+            <section class="note-sources" aria-labelledby="sources-title">
+              <h3 id="sources-title">古籍寻踪</h3>
+              <ul id="source-list"></ul>
+            </section>
+          </div>
+          <div class="reader-view" id="reader-view" hidden>
+            <button class="reader-back" id="reader-back" type="button">← 返回香笺</button>
+            <h3 id="reader-title"></h3>
+            <div id="reader-records"></div>
+            <p class="reader-status">本站古籍引文据识典古籍电子文本整理，部分文字可能存在识别误差，请以原书为准。</p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <script defer src="./categories.js"></script>
+    <script defer src="./main.js"></script>
+    <script defer src="./notes/data/chenxiang.js"></script>
+    <script defer src="./notes/data/chenxiang-curation.js"></script>
+    <script defer src="./notes/data/wood-notes.js"></script>
+    <script defer src="./notes/notes-config.js"></script>
+    <script defer src="./notes/data/flower-notes.js"></script>
+    <script defer src="./notes/flower-notes-config.js"></script>
+    <script defer src="./notes/data/herb-notes.js"></script>
+    <script defer src="./notes/herb-notes-config.js"></script>
+    <script defer src="./notes/data/fruit-notes.js"></script>
+    <script defer src="./notes/fruit-notes-config.js"></script>
+    <script defer src="./notes/data/resin-notes.js"></script>
+    <script defer src="./notes/resin-notes-config.js"></script>
+    <script defer src="./notes/data/aromatic-notes.js"></script>
+    <script defer src="./notes/aromatic-notes-config.js"></script>
+    <script defer src="./notes/data/animal-notes.js"></script>
+    <script defer src="./notes/animal-notes-config.js"></script>
+    <script defer src="./notes/note.js"></script>
+    <script defer src="./notes/folio-note-bridge.js"></script>
+    <script defer src="../../../xiangshi/material-entry.js"></script>
+  </body>
+</html>

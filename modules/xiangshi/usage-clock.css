@@ -1,0 +1,4 @@
+/* USE_02 only: inherits the approved USE_01 exhibition template verbatim. */
+.usage-detail-page[data-usage-id="USE_02"] .usage-art-stage { aspect-ratio:3/2; }
+.usage-detail-page[data-usage-id="USE_02"] usage-clock-burning { position:absolute; display:block; inset:0; pointer-events:none; }
+.usage-detail-page[data-usage-id="USE_02"] usage-clock-burning canvas { display:block; width:100%; height:100%; }

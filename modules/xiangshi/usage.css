@@ -1,0 +1,180 @@
+/* Scope every exhibition rule to the new usage component. */
+.usage-page.page { max-width:1360px; padding:28px 42px 24px; }
+.usage-index { min-height:100svh; display:grid; grid-template-rows:auto minmax(0,1fr); }
+.usage-index-head h1 { font-size:34px; line-height:1.3; letter-spacing:.13em; margin:0 0 8px; }
+.usage-index-head p { font-size:15px; color:var(--muted); margin:0; }
+.usage-exhibition { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:30px; align-items:center; padding:20px 0 50px; }
+.usage-topic { display:flex; flex-direction:column; align-items:center; width:100%; padding:0; text-align:center; transition:transform .2s,color .2s; }
+.usage-topic:hover { transform:translateY(-3px); }
+.usage-topic-art { width:100%; height:clamp(190px,24vw,260px); display:flex; justify-content:center; align-items:center; }
+.usage-topic-art img { height:auto; max-height:100%; object-fit:contain; flex:none; }
+.usage-topic-title { font-size:26px; letter-spacing:.14em; line-height:1.5; margin:18px 0 10px; }
+.usage-topic-teaser { font-size:16px; line-height:1.85; color:var(--muted); min-height:3.7em; max-width:17em; }
+.usage-topic-enter { display:block; font-size:13px; line-height:1.8; color:var(--green); margin-top:20px; padding-bottom:2px; border-bottom:1px solid var(--line); }
+.usage-topic:hover .usage-topic-title,.usage-topic:hover .usage-topic-enter { color:var(--rust); }
+.usage-detail-page { position:relative; min-height:100svh; }
+.usage-back { position:absolute; top:26px; left:42px; font-size:14px; }
+.usage-back a { text-decoration:none; color:var(--muted); }
+.usage-back a:hover { color:var(--rust); text-decoration:underline; }
+.usage-detail-head { text-align:center; margin:0 0 9px; }
+.usage-detail-head h1 { font-size:34px; letter-spacing:.17em; line-height:1.35; margin:0 0 6px; }
+.usage-detail-head p { font-size:15px; color:var(--muted); margin:0; }
+.usage-guide { text-align:center; margin:0 0 18px; }
+.usage-guide figure { margin:0; height:clamp(180px,28svh,270px); display:flex; align-items:center; justify-content:center; }
+.usage-guide img { height:100%; width:auto; object-fit:contain; max-width:100%; }
+.usage-guide>p { max-width:820px; margin:6px auto 0; font-size:17px; line-height:1.9; }
+.usage-knowledge { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; padding:18px 0 20px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.usage-knowledge>section { position:relative; padding-left:28px; }
+.usage-knowledge h2 { font-size:22px; letter-spacing:.1em; margin:0 0 8px; }
+.usage-knowledge p { font-size:17px; line-height:1.9; margin:0; }
+.usage-number { position:absolute; top:5px; left:0; font-size:11px; color:var(--muted); }
+.usage-evidence { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:40px; padding-top:16px; }
+.usage-quotation h2 { font-size:14px; color:var(--muted); letter-spacing:.12em; margin:0 0 5px; }
+.usage-quotation blockquote { margin:0 0 5px; font-size:21px; line-height:1.7; }
+.usage-quotation p { margin:0; color:var(--muted); font-size:14px; line-height:1.8; }
+.usage-citation { font-size:13px; color:var(--muted); margin:0 0 3px; }
+.usage-text-link { padding:0; font-size:13px; line-height:1.8; color:var(--green); border-bottom:1px solid var(--line); text-decoration:none; }
+.usage-text-link:hover { color:var(--rust); }
+.usage-related { display:flex; flex-wrap:wrap; align-items:baseline; gap:3px 13px; margin-top:9px; }
+.usage-related h3 { font-size:13px; color:var(--muted); margin:0; letter-spacing:.05em; }
+.usage-source-dialog { width:min(920px,calc(100% - 48px)); max-height:calc(100svh - 60px); }
+.usage-source-reading section { margin:24px 0 0; padding-top:16px; border-top:1px solid var(--line); }
+.usage-source-reading h3 { font-size:19px; margin:0 0 7px; }
+.usage-source-reading blockquote { font-size:17px; line-height:1.95; white-space:pre-wrap; }
+.usage-source-reading .usage-source-author { font-size:13px; color:var(--muted); margin:0; }
+.usage-source-reading .usage-source-note { font-size:12px; color:var(--muted); margin:9px 0 0; }
+@media(min-width:1001px) and (max-height:800px) {
+ .usage-page.page { padding-top:24px; }
+ .usage-guide figure { height:235px; }
+ .usage-guide { margin-bottom:13px; }
+ .usage-knowledge { padding:14px 0 16px; }
+ .usage-evidence { padding-top:12px; }
+}
+@media(max-width:1000px) {
+ .usage-exhibition { grid-template-columns:repeat(2,minmax(0,1fr)); gap:35px; padding-bottom:25px; }
+ .usage-topic-art { height:230px; }
+ .usage-detail-head { margin-top:32px; }
+ .usage-knowledge { gap:20px; }
+ .usage-knowledge>section { padding-left:20px; }
+ .usage-knowledge p { font-size:16px; }
+}
+@media(max-width:600px) {
+ .usage-page.page { padding:65px 22px 30px; }
+ .usage-exhibition { grid-template-columns:1fr; gap:36px; }
+ .usage-topic { max-width:380px; margin:auto; }
+ .usage-topic-art { height:235px; }
+ .usage-topic-title { margin-top:10px; }
+ .usage-topic-enter { margin-top:10px; }
+ .usage-back { top:25px; left:22px; }
+ .usage-detail-head { margin-top:6px; }
+ .usage-guide figure { height:220px; }
+ .usage-guide>p { font-size:16px; }
+ .usage-knowledge,.usage-evidence { grid-template-columns:1fr; gap:22px; }
+ .usage-evidence { gap:15px; }
+ .usage-source-dialog { width:calc(100% - 30px); }
+}
+@media(prefers-reduced-motion:reduce) { .usage-topic { transition:none; } }
+
+/* V0.9: only the USE_01 detail exhibition. Index and all other modules locked. */
+.usage-detail-page.page { max-width:1280px; padding:25px 42px 26px; }
+.usage-detail-page .usage-detail-head { margin:0 0 3px; }
+.usage-detail-page .usage-detail-head h1 { font-size:34px; margin-bottom:5px; }
+.usage-detail-page .usage-guide { display:grid; grid-template-columns:49% 51%; align-items:center; gap:0; margin:0 0 6px; text-align:left; }
+.usage-detail-page .usage-guide figure { height:auto; display:block; }
+.usage-detail-page .usage-art-stage { position:relative; width:100%; aspect-ratio:3/2; }
+.usage-detail-page .usage-art-stage>img { display:block; width:100%; height:100%; }
+.usage-detail-page usage-png-smoke { display:block; position:absolute; inset:0; pointer-events:none; }
+.usage-detail-page usage-png-smoke canvas { display:block; width:100%; height:100%; }
+.usage-detail-page .usage-guide-copy { padding:0 36px 0 52px; }
+.usage-detail-page .usage-guide-copy h2 { font-size:25px; letter-spacing:.13em; margin:0 0 17px; font-weight:400; }
+.usage-detail-page .usage-guide-copy p { font-size:19px; line-height:2; margin:0; max-width:25em; }
+.usage-detail-page .usage-section-heading { display:flex; align-items:center; justify-content:center; gap:24px; font-size:22px; font-weight:400; letter-spacing:.15em; margin:0 0 17px; }
+.usage-detail-page .usage-section-heading::before,.usage-detail-page .usage-section-heading::after { content:''; height:1px; width:95px; background:var(--line); }
+.usage-detail-page .usage-knowledge { gap:36px; border:0; padding:0 0 20px; }
+.usage-detail-page .usage-knowledge>section { padding:0; }
+.usage-detail-page .usage-knowledge h3 { display:flex; align-items:center; gap:10px; font-size:21px; font-weight:400; letter-spacing:.07em; margin:0 0 9px; }
+.usage-detail-page .usage-number { position:static; display:inline-flex; align-items:center; justify-content:center; flex:none; width:29px; height:29px; border:1px solid rgba(156,117,85,.35); border-radius:50%; font-size:18px; color:#96745a; }
+.usage-detail-page .usage-knowledge p { font-size:17px; line-height:1.85; }
+.usage-detail-page .usage-evidence { grid-template-columns:48% 52%; gap:0; padding:17px 24px 18px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:rgba(227,208,175,.15); }
+.usage-detail-page .usage-quotation { padding-right:24px; }
+.usage-detail-page .usage-quotation h2 { font-size:15px; margin-bottom:7px; }
+.usage-detail-page .usage-quotation blockquote { font-size:23px; line-height:1.65; margin-bottom:5px; }
+.usage-detail-page .usage-evidence-links { padding-left:25px; border-left:1px solid var(--line); }
+.usage-detail-page .usage-citation { display:flex; flex-wrap:wrap; gap:0 10px; font-size:14px; line-height:1.8; color:#706252; margin-bottom:2px; }
+.usage-detail-page .usage-related { margin-top:8px; gap:1px 13px; }
+.usage-detail-page .usage-related h3 { width:100%; }
+.usage-detail-page .usage-detail-head,.usage-detail-page .usage-guide,.usage-detail-page .usage-knowledge-wrap,.usage-detail-page .usage-evidence { animation:usage-detail-reveal .65s ease-out both; }
+.usage-detail-page .usage-guide { animation-delay:.07s; }
+.usage-detail-page usage-png-smoke { animation:usage-smoke-reveal 1.9s .25s ease-out both; }
+@keyframes usage-detail-reveal { from { opacity:0; } to { opacity:1; } }
+@keyframes usage-smoke-reveal { from { opacity:0; } to { opacity:1; } }
+@media(min-width:1001px) and (max-height:800px) {
+ .usage-detail-page.page { max-width:1210px; padding-top:23px; }
+ .usage-detail-page .usage-guide { grid-template-columns:47% 53%; }
+ .usage-detail-page .usage-guide-copy { padding-left:48px; }
+ .usage-detail-page .usage-guide-copy p { font-size:18px; }
+ .usage-detail-page .usage-section-heading { margin-bottom:14px; }
+ .usage-detail-page .usage-knowledge { padding-bottom:17px; }
+ .usage-detail-page .usage-evidence { padding-top:14px; padding-bottom:15px; }
+}
+@media(max-width:1000px) {
+ .usage-detail-page.page { padding-top:60px; }
+ .usage-detail-page .usage-detail-head { margin-top:0; }
+ .usage-detail-page .usage-guide-copy { padding:0 0 0 28px; }
+ .usage-detail-page .usage-guide-copy p { font-size:17px; }
+ .usage-detail-page .usage-knowledge { gap:22px; }
+ .usage-detail-page .usage-knowledge p { font-size:16px; }
+}
+@media(max-width:600px) {
+ .usage-detail-page.page { padding:62px 22px 28px; }
+ .usage-detail-page .usage-guide { grid-template-columns:1fr; margin:10px 0 24px; }
+ .usage-detail-page .usage-guide figure { height:auto; }
+ .usage-detail-page .usage-guide-copy { padding:8px 0 0; }
+ .usage-detail-page .usage-guide-copy h2 { font-size:22px; margin-bottom:10px; }
+ .usage-detail-page .usage-guide-copy p { font-size:17px; }
+ .usage-detail-page .usage-section-heading { font-size:21px; gap:14px; }
+ .usage-detail-page .usage-section-heading::before,.usage-detail-page .usage-section-heading::after { width:45px; }
+ .usage-detail-page .usage-knowledge,.usage-detail-page .usage-evidence { grid-template-columns:1fr; }
+ .usage-detail-page .usage-knowledge { gap:23px; padding-bottom:24px; }
+ .usage-detail-page .usage-evidence { padding:18px 16px; gap:16px; }
+ .usage-detail-page .usage-quotation { padding:0; }
+ .usage-detail-page .usage-evidence-links { padding:14px 0 0; border-left:0; border-top:1px solid var(--line); }
+}
+@media(prefers-reduced-motion:reduce) {
+ .usage-detail-page .usage-detail-head,.usage-detail-page .usage-guide,.usage-detail-page .usage-knowledge-wrap,.usage-detail-page .usage-evidence,.usage-detail-page usage-png-smoke { animation:none; }
+}
+/* Keep large artwork without letting its transparent upper area consume a short viewport. */
+.usage-detail-page .usage-section-heading { line-height:1.45; }
+.usage-detail-page .usage-knowledge h3 { line-height:1.45; }
+@media(min-width:1001px) and (max-height:800px) {
+ .usage-detail-page .usage-art-stage { width:min(100%,440px); margin-inline:auto; }
+}
+@media(min-width:1001px) and (max-height:800px) { .usage-detail-page.page { padding-bottom:18px; } }
+/* The fading title forms a stacking context; navigation must remain above it. */
+.usage-detail-page .usage-back { z-index:2; }
+
+/* V0.10: only USE_01 detail sizing; approved text, numbering and lower split preserved. */
+.usage-detail-page.page { padding-top:20px; padding-bottom:20px; }
+.usage-detail-page .usage-detail-head p { line-height:1.6; }
+.usage-detail-page .usage-guide { margin-top:0; margin-bottom:2px; }
+.usage-detail-page .usage-art-stage { aspect-ratio:1535/1024; width:82%; margin-inline:auto; }
+.usage-detail-page .usage-section-heading { margin-bottom:10px; }
+.usage-detail-page .usage-knowledge { padding-bottom:13px; }
+.usage-detail-page .usage-knowledge p { line-height:1.75; }
+.usage-detail-page .usage-evidence { padding-top:13px; padding-bottom:13px; }
+.usage-detail-page .usage-related { margin-top:5px; }
+@media(min-width:1001px) and (max-height:800px) {
+ .usage-detail-page .usage-art-stage { width:min(82%,360.8px,max(270px,calc(149.9svh - 674.55px))); }
+ .usage-detail-page.page { padding-top:18px; padding-bottom:16px; }
+ .usage-detail-page .usage-guide-copy h2 { margin-bottom:13px; }
+}
+@media(max-width:1000px) {
+ .usage-detail-page.page { padding-top:60px; }
+ .usage-detail-page .usage-art-stage { width:82%; }
+}
+@media(max-width:600px) {
+ .usage-detail-page.page { padding-top:62px; padding-bottom:28px; }
+ .usage-detail-page .usage-guide { margin-bottom:22px; }
+ .usage-detail-page .usage-art-stage { width:90%; }
+ .usage-detail-page .usage-knowledge { padding-bottom:22px; }
+}

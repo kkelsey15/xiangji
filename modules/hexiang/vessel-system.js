@@ -1,0 +1,19 @@
+/* Vessel-only rendering, registration and spatial adapter. Base scene, art and camera are retained. */
+(()=>{'use strict';const C=Craft,S=C.Spatial,SP=C.Scene.prototype,pose=SP.toolPose,begin=C.Official.beginFrame;
+const V=window.Vessels={catalog:VesselCatalog,id:'F01',previous:null,switchTime:1,images:{},state:'closed',clock:0,lidOffset:{x:0,y:0},batch:null,busy:false,reference:false,previewElapsed:0,ready:null};
+V.get=()=>V.catalog.find(v=>v.id===V.id);V.config=id=>V.catalog.find(v=>v.id===id);V.rect=part=>{const meta=VesselArtMeta[part.key],at=part.at;return{x:at[0]-(part.anchor[0]-meta.crop[0])*part.scale,y:at[1]-(part.anchor[1]-meta.crop[1])*part.scale,w:meta.size[0]*part.scale,h:meta.size[1]*part.scale}};
+V.ready=Promise.all(Object.entries(VesselArt).map(async([id,url])=>{const im=new Image;im.src=url;await im.decode();V.images[id]=im;}));
+V.apply=()=>Object.assign(S.portal,V.get().mouth);V.select=id=>{if(!V.config(id)||V.busy)return false;if(id!==V.id){V.previous=V.id;V.id=id;V.switchTime=0;V.reference=false;V.apply();window.dispatchEvent(new CustomEvent('hexiang:vessel-preview',{detail:{id}}));}return true;};V.shift=n=>{let i=V.catalog.findIndex(v=>v.id===V.id);return V.select(V.catalog[(i+n+4)%4].id)};V.confirm=()=>{V.confirmedId=V.id;return V.id};V.reset=()=>{V.state='closed';V.clock=0;V.lidOffset={x:0,y:0};V.busy=false;V.previous=null;V.switchTime=1;V.reference=false;};
+function image(g,part,offset={x:0,y:0}){const r=V.rect(part),im=V.images[part.key];if(im)g.drawImage(im,r.x+offset.x,r.y+offset.y,r.w,r.h)}
+function shadow(g,c){VesselShadows.draw(g,c);}
+
+function drawConfig(scene,g,c,front){if(c.native){if(!front)g.drawImage(scene.images.censerShadow,0,0);g.drawImage(scene.images[front?'censerFront':'censer'],0,0);return;}if(front&&c.front){image(g,c.front);return;}if(!front)shadow(g,c);g.save();if(front){const lidBottom=c.hasLid&&Math.abs(V.lidOffset.x)<c.mouth.rx?V.rect(c.lid).y+V.rect(c.lid).h+V.lidOffset.y-2:c.mouth.y,nearY=Math.max(c.mouth.y,lidBottom);g.beginPath();g.rect(c.mouth.x-c.mouth.rx-9,nearY,c.mouth.rx*2+18,c.foot[1]-nearY+10);g.clip();}
+ if(c.hasLid){if(V.reference&&!front){const scale=c.id==='F03'?.342:.264;image(g,{key:c.art.full,scale,anchor:c.id==='F03'?[767,985]:[510,1467],at:c.foot});}else{image(g,c.body);if(!front)image(g,c.lid,V.lidOffset);}}
+ else image(g,c.full);g.restore();}
+SP.censer=function(g,front=false){const c=V.get(),p=this.pos().censer,ui=window.UIB;if(ui&&!ui.state.entered&&ui.state.intro===0)return;if(p.alpha<=0)return;g.save();g.globalAlpha*=p.alpha*(ui&&!ui.state.entered?C.smooth(V.previewElapsed):1);if(V.previous&&V.switchTime<1){const k=C.smooth(V.switchTime);g.save();g.globalAlpha*=1-k;drawConfig(this,g,V.config(V.previous),front);g.restore();g.globalAlpha*=k;}drawConfig(this,g,c,front);if(!front)this.smoke?.draw(g);g.restore();};
+V.step=function(s,dt){if(V.batch!==s.m.batch){V.batch=s.m.batch;V.reset();}const ui=window.UIB;if(ui&&!ui.state.entered){V.previewElapsed=ui.state.intro===1?Math.min(1,V.previewElapsed+dt/.75):0;}V.switchTime=Math.min(1,V.switchTime+dt/.42);if(V.switchTime>=1)V.previous=null;V.apply();};
+C.Official.beginFrame=function(s,dt){begin(s,dt);V.step(s,dt)};
+// Preserve scoop/tilt/exit poses. Only the traveling destination changes to this vessel's real aperture.
+SP.toolPose=function(t){const q=pose.call(this,t);if(t.kind!=='transfer'||t.worldPose)return q;const u=t.u||0,gain=u<.62?C.smooth((u-.46)/.16):u<.84?1:1-C.smooth((u-.84)/.16),m=V.get().mouth;return{...q,x:q.x+(m.x-835)*gain,y:q.y+(m.y-32-548)*gain};};
+V.snapshot=()=>({id:V.id,confirmedId:V.confirmedId||null,state:V.state,busy:V.busy,offset:{...V.lidOffset},mouth:{...V.get().mouth},body:V.get().body?V.rect(V.get().body):V.get().full?V.rect(V.get().full):null,lid:V.get().lid?V.rect(V.get().lid):null,smoke:V.get().smoke});V.apply();
+})();

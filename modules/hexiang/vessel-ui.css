@@ -1,0 +1,15 @@
+/* Vessel-step only. Accepted global UI surfaces, controls and other stages are untouched. */
+#ui-vessel .vessel-description{min-height:90px;line-height:1.65;color:#3d5142;text-align:left;margin:0 0 2px;font-size:14px}
+#ui-vessel{align-items:center;top:22%}#ui-vessel>div{width:330px}#ui-vessel #ui-history-toggle{font-size:13px!important;padding:4px 8px!important;width:auto;height:auto;min-height:26px;white-space:nowrap}
+.vessel-history{position:absolute;width:300px;max-height:340px;overflow:auto;pointer-events:auto;padding:10px 14px;text-align:left;font-size:13px;line-height:1.65;scrollbar-width:thin;scrollbar-color:#7d8b70 transparent}
+.vessel-history header{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #73816855;padding-bottom:5px}
+.vessel-history header strong{font-size:14px;font-weight:500}.vessel-history p{margin:9px 0}.vessel-history a{display:block;color:#315d46;text-underline-offset:3px;margin:6px 0}.vessel-history .vessel-art-note{font-size:12px;color:#53604c;border-top:1px solid #73816833;padding-top:7px}
+body[data-surface=B] .vessel-history:before{inset:0;background:linear-gradient(90deg,rgba(var(--ui-paper),.84),rgba(var(--ui-paper),.77));mask-image:none;border-top:1px solid #73816855;border-bottom:1px solid #73816855}
+@media(max-height:820px){#ui-vessel .vessel-description{font-size:13px;min-height:82px}.vessel-history{max-height:285px;font-size:12px;width:285px}}
+
+/* R3.4A.1: same floating surface and width; concise facts fit without an inner scrollbar. */
+.vessel-history{max-height:none;overflow:visible}
+.vessel-history .vessel-facts{display:grid;grid-template-columns:4em minmax(0,1fr);gap:5px 9px;margin:9px 0 7px}
+.vessel-history .vessel-facts dt{color:#687361}.vessel-history .vessel-facts dd{margin:0}
+.vessel-history .vessel-source-links a{margin:3px 0}
+.vessel-history .vessel-art-note{font-size:11px;line-height:1.55;color:#697160;margin:7px 0 0;padding-top:7px}

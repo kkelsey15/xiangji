@@ -1,0 +1,7 @@
+香迹：古代文人香文化的数字重构
+
+本站原创美术、文字及工程内容的权利归原权利人所有，本发布包不另行授予素材再分发许可。古籍原文保留原有出处及版本信息。
+
+字体：马善政毛笔楷书（Google Fonts / SIL OFL）；齐伋体（Lingdong Huang / SIL OFL）；思源宋体（Adobe / SIL OFL）；Arphic 衍生补字字体（Arphic Public License）。许可全文随对应字体保留。齐伋体来源：https://github.com/LingDong-/qiji-font；马善政来源：https://github.com/google/fonts/tree/main/ofl/mashanzheng；思源宋体来源：https://github.com/adobe-fonts/source-han-serif。
+
+第三方代码：React、React DOM、Scheduler 为 MIT 许可，见 licenses/；GSAP 许可入口见 licenses/GSAP-NOTICE.txt。

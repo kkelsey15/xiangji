@@ -1,0 +1,260 @@
+{
+  "GJ_001": {
+    "template": "C",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_002": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_003": {
+    "template": "A",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "左页原文之前",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_004": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_005": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_006": {
+    "template": "A",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "左页原文之前",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_007": {
+    "template": "C",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_008": {
+    "template": "C",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_009": {
+    "template": "C",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_010": {
+    "template": "A",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "左页原文之前",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_011": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_012": {
+    "template": "C",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_013": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_014": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_015": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_016": {
+    "template": "B",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_017": {
+    "template": "B",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_018": {
+    "template": "B",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_019": {
+    "template": "B",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_020": {
+    "template": "B",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_021": {
+    "template": "B",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_022": {
+    "template": "C",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_023": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_024": {
+    "template": "B",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_025": {
+    "template": "A",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "左页原文之前",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_026": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_027": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_028": {
+    "template": "C",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "无",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_029": {
+    "template": "C",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_030": {
+    "template": "C",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_031": {
+    "template": "C",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_032": {
+    "template": "C",
+    "textType": "笔记／题识／散文",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_033": {
+    "template": "B",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_034": {
+    "template": "B",
+    "textType": "诗词／题咏",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "诗句依原句读分行；不改文字标点"
+  },
+  "GJ_035": {
+    "template": "B",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_036": {
+    "template": "C",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_037": {
+    "template": "B",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_038": {
+    "template": "B",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_039": {
+    "template": "C",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_040": {
+    "template": "C",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_041": {
+    "template": "A",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "左页原文之前",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_042": {
+    "template": "B",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "左页原文及出处之后",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  },
+  "GJ_043": {
+    "template": "C",
+    "textType": "香谱名物／用香记载",
+    "illustrationPosition": "无",
+    "paragraphLayout": "自然段，长篇仅按已有句读拆分续页"
+  }
+}
