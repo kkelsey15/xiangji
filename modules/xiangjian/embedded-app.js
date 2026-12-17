@@ -6,8 +6,23 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 let busy=false;const post=(type,extra={})=>parent.postMessage({type,...extra},location.origin);
 async function action(fn){if(busy)return;busy=true;try{await fn();}catch(e){$('viewer-status').textContent=e.message;}finally{busy=false;}}
 function persist(){cache.set(state.snapshot.batchId,{snapshot:structuredClone(state.snapshot),date:state.date,card:structuredClone(state.card),regen:state.regen,manualName:state.manualName});}
-function loadV2(key){if(!images[key])images[key]=new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(Error('V2美术素材未能加载。'));im.src=XJ_ART_V2[key];});return images[key];}
-function loadImage(realm){if(realm==='bamboo-study')return loadV2('bambooV2');const key=art[realm]+'V2';if(!images[key])images[key]=new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(Error('香境V2底图未能加载。'));im.src=XJ_ART_V22[key];});return images[key];}
+async function withLimit(task,ms=45000){
+ let timer;
+ try{return await Promise.race([task,new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('香笺资源加载超时，请重试。')),ms)})])}
+ finally{clearTimeout(timer)}
+}
+function loadV2(key){
+ if(!images[key])images[key]=(async()=>{
+  const url=XJ_ART_V2[key]||XJ_ART_V22[key];
+  for(let i=0;i<2;i++){
+   const im=new Image();im.src=url;
+   try{await withLimit(im.decode());return im}
+   catch(e){im.removeAttribute('src');if(i){delete images[key];throw Error('香笺底图或朱印加载失败，请重试。')}}
+  }
+ })();
+ return images[key]
+}
+function loadImage(realm){return loadV2(art[realm]+'V2')}
 function width(ctx,t,spacing=0){return ctx.measureText(t).width+Math.max(0,[...t].length-1)*spacing;}
 function ink(ctx,t,x,y,spacing=0){for(const ch of t){ctx.fillText(ch,x,y);x+=ctx.measureText(ch).width+spacing;}}
 function wrap(ctx,t,max,spacing=0){const lines=[];let line='';for(const ch of [...t]){if(ch==='\n'){lines.push(line);line='';continue;}if(width(ctx,line+ch,spacing)>max&&line){if('，。！？；：、》）」』'.includes(ch)){line+=ch;lines.push(line);line='';}else{lines.push(line);line=ch;}}else line+=ch;}if(line)lines.push(line);return lines;}
@@ -21,7 +36,16 @@ const V22_SONG='"XJ Song", "XJ Evidence Han", "Songti SC", serif';
 const v22Title=()=> '"XJ Qiji", "XJ Qiji Fallback", "XJ Song", "XJ Evidence Han", serif';
 function v22Sync(){document.body.dataset.fontScheme='A';document.body.dataset.preview='scene';document.body.dataset.realm=state.snapshot.sceneId;}
 function v22HasGlyph(c){const cp=c.codePointAt(0);return XJ_TITLE_COVERAGE[state.fontScheme].some(([a,b])=>cp>=a&&cp<=b);}
-async function v22Fonts(){await Promise.all([document.fonts.load('400 100px "XJ Qiji"','沉水伴香境'),document.fonts.load('400 100px "XJ Qiji Fallback"'),document.fonts.load('400 32px "XJ Song"'),document.fonts.load('400 32px "XJ Evidence Han"','𦶟𠉀')]);await document.fonts.ready;}
+async function v22Fonts(){
+ const title=state.card.name.text+'香境寻踪沉水伴';
+ const body=title+JSON.stringify(state.card)+'〇一二三四五六七八九十年月日份　·';
+ await withLimit(Promise.all([
+  document.fonts.load('400 100px "XJ Qiji"',title),
+  document.fonts.load('400 100px "XJ Qiji Fallback"',title),
+  document.fonts.load('400 32px "XJ Song"',body),
+  document.fonts.load('400 32px "XJ Evidence Han"','𦶟𠉀')
+ ]).then(faces=>{if(faces.some(group=>!group.length))throw Error('香笺字体未能载入，请重试。')}));
+}
 function v22Font(ctx,size,title=false){ctx.font='400 '+size+'px '+(title?v22Title():V22_SONG);ctx.textBaseline='alphabetic';}
 function chineseNumber(n){const z='零一二三四五六七八九';n=Number(n);return n<10?z[n]:n<20?'十'+(n%10?z[n%10]:''):z[Math.floor(n/10)]+'十'+(n%10?z[n%10]:'');}
 function chineseDate(s){const m=String(s).match(/(\d{4})年(\d{1,2})月(\d{1,2})日/);return m?[...m[1]].map(x=>'〇一二三四五六七八九'[+x]).join('')+'年'+chineseNumber(m[2])+'月'+chineseNumber(m[3])+'日':s;}
@@ -60,6 +84,6 @@ $('cancel-rename').onclick=()=>{$('rename-form').hidden=true;$('edit-toggle').se
 async function rename(text){const value=text.trim(),missing=[...value].filter(c=>!v22HasGlyph(c));if(missing.length)throw Error('目前缺少可用字形：'+[...new Set(missing)].join('、')+'。请更换后题名。');if(!value||[...value].length>32||/[\r\n\x00-\x1f]/.test(value))throw Error('请题写1至32字，不含换行。');state.manualName=true;state.card.name.user_authored=true;state.card.name.text=value;state.card.needs_manual_name=false;state.card.presentation.page1.title=value;persist();await drawLeft();}
 $('rename-form').onsubmit=e=>{e.preventDefault();action(async()=>{try{await rename($('custom-name').value);$('rename-error').textContent='';$('rename-form').hidden=true;$('edit-toggle').setAttribute('aria-expanded','false');$('viewer-status').textContent='香名已落定。';}catch(err){$('rename-error').textContent=err.message;}});};
 $('export').onclick=()=>action(exportPNG);
-window.addEventListener('message',e=>{if(e.source!==parent||e.origin!==location.origin||e.data?.type!=='xiangji:open-card')return;action(()=>open(e.data.payload));});
+window.addEventListener('message',e=>{if(e.source!==parent||e.origin!==location.origin||e.data?.type!=='xiangji:open-card')return;action(async()=>{try{await open(e.data.payload);post('xiangji:card-visible')}catch(err){post('xiangji:card-error',{message:err.message})}});});
 window.XJApp={state,open,close,rename,drawLeft,exportPNG,renderRight,saveOperation:()=>({...structuredClone(state.card.operation_record),name:state.card.name.text,date:state.date})};post('xiangji:card-ready');
 })();

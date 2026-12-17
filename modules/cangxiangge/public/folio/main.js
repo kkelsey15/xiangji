@@ -76,9 +76,9 @@ if (debug) {
 }
 
 const imageCache=new Map();let turnGeneration=0;
-function ensureImage(url,low=false){if(imageCache.has(url))return imageCache.get(url);const task=new Promise((resolve,reject)=>{const im=new Image;im.fetchPriority=low?'low':'high';im.decoding='async';im.onload=()=>im.decode().then(resolve,reject);im.onerror=reject;im.src=url;});imageCache.set(url,task);task.catch(()=>imageCache.delete(url));return task;}
+function ensureImage(url,low=false){if(imageCache.has(url))return imageCache.get(url);const task=new Promise((resolve,reject)=>{const im=new Image;im.fetchPriority=low?'low':'high';im.decoding='async';im.src=url;(parent.xjDecode?parent.xjDecode(im):im.decode()).then(resolve,reject);});imageCache.set(url,task);task.catch(()=>imageCache.delete(url));return task;}
 function ensurePage(index){return Promise.all((pages[index]?.items||[]).filter(x=>x.image).map(x=>ensureImage(x.image)));}
-function warmAdjacent(){const items=pages[pageIndex+1]?.items||[];let i=0;const nextImage=()=>{if(i>=items.length||document.hidden)return;const item=items[i++];if(item.image)ensureImage(item.image,true).catch(()=>{}).finally(()=>setTimeout(nextImage,180));else nextImage();};(window.requestIdleCallback||setTimeout)(nextImage);}
+function warmAdjacent(){const items=pages[pageIndex+1]?.items||[];let i=0;const nextImage=()=>{if(turning||parent.xiangjiModuleActive===false||i>=items.length||document.hidden)return;const item=items[i++];if(item.image)ensureImage(item.image,true).catch(()=>{}).finally(()=>setTimeout(nextImage,180));else nextImage();};(window.requestIdleCallback||setTimeout)(nextImage);}
 
 const chinese = value => value < 11 ? ['零','一','二','三','四','五','六','七','八','九','十'][value] : String(value);
 
@@ -187,5 +187,5 @@ document.addEventListener('keydown', (event) => {
   }
 });
 
-const initialDisplay=document.querySelector('.display');initialDisplay.style.visibility='hidden';
+const initialDisplay=document.querySelector('.display');initialDisplay.style.visibility='hidden';close.style.visibility='visible';parent.postMessage({type:'xiangji:folio-ready'},location.origin);
 ensurePage(0).then(()=>{renderPage();initialDisplay.style.visibility='';requestAnimationFrame(()=>requestAnimationFrame(()=>parent.postMessage({type:'xiangji:folio-ready'},location.origin)));warmAdjacent();}).catch(()=>{renderPage();initialDisplay.style.visibility='';requestAnimationFrame(()=>requestAnimationFrame(()=>parent.postMessage({type:'xiangji:folio-ready'},location.origin)));});

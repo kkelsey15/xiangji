@@ -6,8 +6,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "研末与研细",
       "category": "研末",
       "illustration": {
-        "file": "process_01_grinding.png",
-        "relativePath": "assets/process/process_01_grinding.png",
+        "file": "process_01_grinding.webp",
+        "relativePath": "assets/process/process_01_grinding.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -68,8 +68,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "调和",
       "category": "调和与蜜和",
       "illustration": {
-        "file": "process_02_mixing.png",
-        "relativePath": "assets/process/process_02_mixing.png",
+        "file": "process_02_mixing.webp",
+        "relativePath": "assets/process/process_02_mixing.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -129,8 +129,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "蜜和",
       "category": "调和与蜜和",
       "illustration": {
-        "file": "process_02_mixing.png",
-        "relativePath": "assets/process/process_02_mixing.png",
+        "file": "process_02_mixing.webp",
+        "relativePath": "assets/process/process_02_mixing.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -190,8 +190,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "炼蜜",
       "category": "调和与蜜和",
       "illustration": {
-        "file": "process_02_mixing.png",
-        "relativePath": "assets/process/process_02_mixing.png",
+        "file": "process_02_mixing.webp",
+        "relativePath": "assets/process/process_02_mixing.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -239,8 +239,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "成丸",
       "category": "成形",
       "illustration": {
-        "file": "process_03_shaping.png",
-        "relativePath": "assets/process/process_03_shaping.png",
+        "file": "process_03_shaping.webp",
+        "relativePath": "assets/process/process_03_shaping.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -288,8 +288,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "成饼",
       "category": "成形",
       "illustration": {
-        "file": "process_03_shaping.png",
-        "relativePath": "assets/process/process_03_shaping.png",
+        "file": "process_03_shaping.webp",
+        "relativePath": "assets/process/process_03_shaping.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -336,8 +336,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "模印脱花",
       "category": "成形",
       "illustration": {
-        "file": "process_03_shaping.png",
-        "relativePath": "assets/process/process_03_shaping.png",
+        "file": "process_03_shaping.webp",
+        "relativePath": "assets/process/process_03_shaping.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -384,8 +384,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "浸渍",
       "category": "浸渍与加热",
       "illustration": {
-        "file": "process_05_soaking_heating.png",
-        "relativePath": "assets/process/process_05_soaking_heating.png",
+        "file": "process_05_soaking_heating.webp",
+        "relativePath": "assets/process/process_05_soaking_heating.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -431,8 +431,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "煮、煎与熬",
       "category": "浸渍与加热",
       "illustration": {
-        "file": "process_05_soaking_heating.png",
-        "relativePath": "assets/process/process_05_soaking_heating.png",
+        "file": "process_05_soaking_heating.webp",
+        "relativePath": "assets/process/process_05_soaking_heating.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -491,8 +491,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "重汤",
       "category": "浸渍与加热",
       "illustration": {
-        "file": "process_05_soaking_heating.png",
-        "relativePath": "assets/process/process_05_soaking_heating.png",
+        "file": "process_05_soaking_heating.webp",
+        "relativePath": "assets/process/process_05_soaking_heating.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -550,8 +550,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "蒸制",
       "category": "浸渍与加热",
       "illustration": {
-        "file": "process_05_soaking_heating.png",
-        "relativePath": "assets/process/process_05_soaking_heating.png",
+        "file": "process_05_soaking_heating.webp",
+        "relativePath": "assets/process/process_05_soaking_heating.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -586,8 +586,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "干燥",
       "category": "干燥",
       "illustration": {
-        "file": "process_06_drying.png",
-        "relativePath": "assets/process/process_06_drying.png",
+        "file": "process_06_drying.webp",
+        "relativePath": "assets/process/process_06_drying.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -646,8 +646,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "窨藏",
       "category": "窨藏与封贮",
       "illustration": {
-        "file": "process_04_storage.png",
-        "relativePath": "assets/process/process_04_storage.png",
+        "file": "process_04_storage.webp",
+        "relativePath": "assets/process/process_04_storage.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -718,8 +718,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "封贮与收香",
       "category": "窨藏与封贮",
       "illustration": {
-        "file": "process_04_storage.png",
-        "relativePath": "assets/process/process_04_storage.png",
+        "file": "process_04_storage.webp",
+        "relativePath": "assets/process/process_04_storage.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -790,8 +790,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "杵捣与槌合",
       "category": "调和与蜜和",
       "illustration": {
-        "file": "process_02_mixing.png",
-        "relativePath": "assets/process/process_02_mixing.png",
+        "file": "process_02_mixing.webp",
+        "relativePath": "assets/process/process_02_mixing.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {
@@ -837,8 +837,8 @@ window.XIANGSHI_CRAFT_SAMPLES = {
       "name": "为衣",
       "category": "成形",
       "illustration": {
-        "file": "process_03_shaping.png",
-        "relativePath": "assets/process/process_03_shaping.png",
+        "file": "process_03_shaping.webp",
+        "relativePath": "assets/process/process_03_shaping.webp",
         "role": "通用工艺类别示意；不代表具体香方精确复原"
       },
       "fixedContent": {

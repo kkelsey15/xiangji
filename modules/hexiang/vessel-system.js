@@ -2,7 +2,7 @@
 (()=>{'use strict';const C=Craft,S=C.Spatial,SP=C.Scene.prototype,pose=SP.toolPose,begin=C.Official.beginFrame;
 const V=window.Vessels={catalog:VesselCatalog,id:'F01',previous:null,switchTime:1,images:{},state:'closed',clock:0,lidOffset:{x:0,y:0},batch:null,busy:false,reference:false,previewElapsed:0,ready:null};
 V.get=()=>V.catalog.find(v=>v.id===V.id);V.config=id=>V.catalog.find(v=>v.id===id);V.rect=part=>{const meta=VesselArtMeta[part.key],at=part.at;return{x:at[0]-(part.anchor[0]-meta.crop[0])*part.scale,y:at[1]-(part.anchor[1]-meta.crop[1])*part.scale,w:meta.size[0]*part.scale,h:meta.size[1]*part.scale}};
-V.ready=Promise.all(Object.entries(VesselArt).map(async([id,url])=>{const im=new Image;im.src=url;await im.decode();V.images[id]=im;}));
+V.ready=Promise.all(Object.entries(VesselArt).map(async([id,url])=>{const im=new Image;im.src=url;await window.xjDecode(im);V.images[id]=im;}));
 V.apply=()=>Object.assign(S.portal,V.get().mouth);V.select=id=>{if(!V.config(id)||V.busy)return false;if(id!==V.id){V.previous=V.id;V.id=id;V.switchTime=0;V.reference=false;V.apply();window.dispatchEvent(new CustomEvent('hexiang:vessel-preview',{detail:{id}}));}return true;};V.shift=n=>{let i=V.catalog.findIndex(v=>v.id===V.id);return V.select(V.catalog[(i+n+4)%4].id)};V.confirm=()=>{V.confirmedId=V.id;return V.id};V.reset=()=>{V.state='closed';V.clock=0;V.lidOffset={x:0,y:0};V.busy=false;V.previous=null;V.switchTime=1;V.reference=false;};
 function image(g,part,offset={x:0,y:0}){const r=V.rect(part),im=V.images[part.key];if(im)g.drawImage(im,r.x+offset.x,r.y+offset.y,r.w,r.h)}
 function shadow(g,c){VesselShadows.draw(g,c);}

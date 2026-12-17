@@ -2,7 +2,7 @@
 .network-explanation-line { display:flex; flex-wrap:wrap; align-items:baseline; gap:3px 12px; }
 .statistics-toggle { padding:0; font-size:inherit; line-height:inherit; color:var(--muted); border-bottom:1px solid var(--line); }
 .statistics-toggle:hover { color:var(--rust); }
-.network-statistics { position:fixed; inset:auto; margin:0; width:380px; max-width:calc(100vw - 24px); max-height:calc(100svh - 24px); overflow:auto; padding:18px 22px; color:var(--ink); border:1px solid rgba(111,89,62,.32); background:#f2eadb url("assets/xiangshi_bg.png") center/cover no-repeat; box-shadow:0 3px 14px rgba(75,57,37,.10); font:13px/1.85 var(--serif); }
+.network-statistics { position:fixed; inset:auto; margin:0; width:380px; max-width:calc(100vw - 24px); max-height:calc(100svh - 24px); overflow:auto; padding:18px 22px; color:var(--ink); border:1px solid rgba(111,89,62,.32); background:#f2eadb url("assets/xiangshi_bg.webp") center/cover no-repeat; box-shadow:0 3px 14px rgba(75,57,37,.10); font:13px/1.85 var(--serif); }
 .network-statistics h4 { font-size:15px; font-weight:400; letter-spacing:.08em; margin:0 0 9px; }
 .network-statistics p { margin:0 0 9px; }
 .network-statistics p:last-child { margin-bottom:0; }

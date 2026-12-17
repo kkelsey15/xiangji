@@ -3,7 +3,7 @@
 html { scroll-behavior: auto; }
 body { background: #f0e6d4; }
 .sr-only { position: fixed; left: 0; top: 0; }
-body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url("assets/xiangshi_bg.png") center / cover no-repeat; pointer-events: none; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; background: url("assets/xiangshi_bg.webp") center / cover no-repeat; pointer-events: none; }
 body[data-view="home"]::before { background: none; }
 .home-link { position: fixed; top: 22px; right: 32px; z-index: 5; padding: 3px 0; color: var(--ink); font-size: 15px; letter-spacing: .1em; text-decoration: none; margin: 0; }
 .home-link:hover { color: var(--rust); text-decoration: underline; }

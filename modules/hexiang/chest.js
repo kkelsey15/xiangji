@@ -1,6 +1,6 @@
 (function(C){'use strict';const H=C.Chest={images:{},config:ChestConfig,staticOnly:false,forced:null};const F=ChestConfig.placement,SP=C.Scene.prototype;
  H.point=([x,y])=>({x:F.offset[0]+x*F.scale,y:F.offset[1]+y*F.scale});
- H.load=async()=>{await Promise.all(Object.entries(ChestImages).map(async([key,src])=>{let im=new Image;im.src=src;await im.decode();H.images[key]=im}));};const load=C.Official.load;C.Official.load=async s=>{await load(s);await H.load();s.boxSpeed=1/1.1};
+ H.load=async()=>{await Promise.all(Object.entries(ChestImages).map(async([key,src])=>{let im=new Image;im.src=src;await window.xjDecode(im);H.images[key]=im}));};const load=C.Official.load;C.Official.load=async s=>{await load(s);await H.load();s.boxSpeed=1/1.1};
  H.patch=function(scene,g,key,src,dst){let c=ChestConfig[key.startsWith('P02B')?'P02B':key.startsWith('P02C')?'P02C':'P02D'].crop,uv=src.map(([x,y])=>[x-c[0],y-c[1]]),im=H.images[key];scene.triangle(g,im,[uv[0],uv[1],uv[2]],[dst[0],dst[1],dst[2]]);scene.triangle(g,im,[uv[0],uv[2],uv[3]],[dst[0],dst[2],dst[3]])};
  H.body=function(g,key='P02B'){let im=H.images[key],b=ChestConfig.P02B.crop;g.drawImage(im,F.offset[0]+b[0]*F.scale,F.offset[1]+b[1]*F.scale,im.width*F.scale,im.height*F.scale)};
  H.geometry=o=>{let th=C.smooth(o)*F.thetaOpen*Math.PI/180,c=Math.cos(th),sn=Math.sin(th),a=F.hinge[0],b=F.hinge[1],left=F.front[0],right=F.front[1],lift=154;return{theta:th,outer:((left[1]-a[1])*c-lift*sn)>=0,quad:[a,b,[b[0]+(right[0]-b[0])*c,b[1]+(right[1]-b[1])*c-lift*sn],[a[0]+(left[0]-a[0])*c,a[1]+(left[1]-a[1])*c-lift*sn]]}};

@@ -2,7 +2,7 @@
 const W=1671,H=941,E=C.ellipse;
 class Scene{
  constructor(canvas,m){this.canvas=canvas;this.g=canvas.getContext('2d');this.m=m;this.scheme='B';this.phase=0;this.images={};this.camera={z:1.27,x:540,y:941};this.cameraStart={...this.camera};this.target={...this.camera};this.cameraT=1;this.layoutT=2;this.fps=0;this.frame=0;this.cost=0;this.clock=performance.now();this.tool=null;this.outline=false;this.far=false;this.boxOpen=0;this.boxTarget=0;this.activeCell=0;this.boxSpeed=1/.9;new ResizeObserver(()=>this.resize()).observe(canvas.parentElement);this.resize();}
- async load(){await Promise.all(Object.entries(SceneImages).map(async([k,src])=>{let im=new Image;im.src=src;await im.decode();this.images[k]=im}));}
+ async load(){await Promise.all(Object.entries(SceneImages).map(async([k,src])=>{let im=new Image;im.src=src;await window.xjDecode(im);this.images[k]=im}));}
  resize(){let b=this.canvas.parentElement.getBoundingClientRect();this.w=b.width;this.h=b.height;this.dpr=Math.min(devicePixelRatio||1,1.5);this.canvas.width=this.w*this.dpr;this.canvas.height=this.h*this.dpr;this.fit=Math.min(this.w/W,this.h/H);this.ox=(this.w-W*this.fit)/2;this.oy=(this.h-H*this.fit)/2;}
  setCamera(far=false,instant=false){this.far=far;let l=Layouts[this.scheme];this.cameraStart={...this.camera};this.target=far?{z:1,x:l.center[0],y:l.center[1]}:{z:l.zoom,x:l.center[0],y:l.center[1]};this.cameraT=instant?1:0;if(instant)this.camera={...this.target};}
  setScheme(k,instant=false){this.scheme=k;this.setCamera(this.phase===4||this.far,instant);}

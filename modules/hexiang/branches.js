@@ -1,7 +1,7 @@
 /* Rigid, root-pinned independent artwork. No mesh deformation or frame UV offset. */
 (()=>{class Branches{
  constructor(scene,env){this.scene=scene;this.env=env;this.mode='normal';this.gustStart=-100;this.debug=false;this.visible=true;this.items=BranchConfig.map(c=>({...c,angle:0,velocity:0}));this.images={};this.time=0;}
- async load(){await Promise.all(Object.entries(BranchImages).map(async([k,v])=>{let im=new Image;im.src=v;await im.decode();this.images[k]=im}));this.scene.images.base=this.images.localBase;}
+ async load(){await Promise.all(Object.entries(BranchImages).map(async([k,v])=>{let im=new Image;im.src=v;await window.xjDecode(im);this.images[k]=im}));this.scene.images.base=this.images.localBase;}
  setMode(mode){this.mode=mode;if(mode==='gust')this.gustStart=this.env.time;this.env.enabled=mode!=='static';if(mode==='static')for(let b of this.items){b.angle=0;b.velocity=0;}}
  gustAt(t){let u=t-this.gustStart;return this.mode==='gust'&&u>0&&u<7?Math.sin(Math.PI*u/7)**2:0;}
  update(dt){this.time=this.env.time;if(this.env.paused||!this.env.visible)return;let active=this.visible&&this.mode!=='static'&&this.env.enabled;for(let b of this.items){let t=this.time-b.delay,g=this.gustAt(t),swell=.8+.2*this.env.wind().gust;let target=active?(b.amp*swell*Math.sin(t*2*Math.PI/b.period+b.phase)+.28*Math.sin(t*2.41+b.phase*.7)+g*(1.35*Math.sin(t*1.03+b.phase)+.6)):0;target=Math.max(-4.7,Math.min(4.7,target));let h=Math.min(dt,.035);let n=+b.id.slice(-1);b.velocity+=(target-b.angle)*(18+2*n)*h;b.velocity*=Math.exp(-(6.2+n*.3)*h);b.angle+=b.velocity*h;if(this.mode==='static'){b.angle=0;b.velocity=0;}}}

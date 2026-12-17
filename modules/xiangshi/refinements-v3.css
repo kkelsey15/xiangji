@@ -77,7 +77,7 @@
 .usage-section p { margin: 0 0 6px; line-height: 1.9; font-size: 16px; }
 .profile-legend { font-size: 11px; color: var(--muted); }
 
-dialog.craft-dialog { width: min(820px,calc(100% - 36px)); padding: 32px 31px 26px; border: 3px double rgba(137,112,72,.45); border-radius: 0; background: linear-gradient(rgba(248,242,228,.68),rgba(248,242,228,.68)),url("assets/xiangshi_bg.png") center/cover no-repeat; }
+dialog.craft-dialog { width: min(820px,calc(100% - 36px)); padding: 32px 31px 26px; border: 3px double rgba(137,112,72,.45); border-radius: 0; background: linear-gradient(rgba(248,242,228,.68),rgba(248,242,228,.68)),url("assets/xiangshi_bg.webp") center/cover no-repeat; }
 .craft-card { display: grid; grid-template-columns: minmax(0,.38fr) minmax(0,.62fr); gap: 27px; align-items: center; }
 .craft-card-art { align-self: center; }
 .craft-card-art img { width: 100%; height: auto; object-fit: contain; }
